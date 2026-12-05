@@ -975,7 +975,6 @@ a:hover { color: var(--cyan-bright); }
   color: var(--cyan-bright);
   font-family: var(--font-mono);
   font-size: 12.5px;
-  overflow-wrap: anywhere;
 }
 
 .exercise {
@@ -2043,6 +2042,7 @@ a:hover { color: var(--cyan-bright); }
   .lesson-head { padding: 22px 18px; }
   .lesson-head .lesson-title { font-size: 26px; }
   .content-section, .exercise, .rubric-wrap, .quiz, .sources { padding: 18px 16px; }
+  .content-section code { overflow-wrap: anywhere; }
   .progress-transfer .micro { flex-basis: 100%; margin-left: 0; }
   .lesson-nav { grid-template-columns: 1fr; }
   .lookup-toolbar { padding: 12px; }

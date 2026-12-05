@@ -2,6 +2,10 @@
 
 Website tĩnh tiếng Việt dạy Maya 2023 từ Beginner → Senior.
 
+- **Live:** <https://maidat09062008-oss.github.io/maya-training-protocol/>
+- **Repo:** <https://github.com/maidat09062008-oss/maya-training-protocol>
+- **Bản deploy:** `06-build/pages/` (chỉ gồm `index.html`, `assets/`, `data/`, `.nojekyll`)
+
 ## Chạy local
 
 ```powershell
@@ -61,13 +65,15 @@ python D:\MAYA-cho-nguoi-moi-bat-dau\08-tools\check_sources.py --check-urls  # c
 
 ## Deploy miễn phí
 
-Site là file tĩnh. Có thể deploy nguyên thư mục `04-website` (trừ `serve.mjs`)
-lên:
+Site đã deploy lên GitHub Pages:
+<https://maidat09062008-oss.github.io/maya-training-protocol/>.
 
-- **Cloudflare Pages**: Direct Upload, build command để trống, output `/`.
-- **GitHub Pages**: push thư mục lên repo, Settings → Pages → Deploy from branch.
+Bản nguồn để deploy nằm ở `06-build/pages/` (không gồm `serve.mjs` và demo cũ).
+Cập nhật: copy file thay đổi vào `06-build/pages/`, commit và push nhánh `main`;
+GitHub Pages tự build lại.
 
-Lưu ý: dùng hash router (`#/...`) nên không cần cấu hình rewrite.
+Có thể deploy tương tự lên **Cloudflare Pages** (Direct Upload, build command để trống,
+output `/`) nếu cần. Dùng hash router (`#/...`) nên không cần cấu hình rewrite.
 
 ## Giới hạn hiện tại
 
