@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "quizzes": {
+    "01-lam-quen-giao-dien": {
+      "title": "KIỂM TRA NHANH // GIAO DIỆN",
+      "questions": [
+        {
+          "q": "Chọn phát biểu đúng về viewport trong Maya.",
+          "options": [
+            "Viewport chỉ hiển thị danh sách object trong scene.",
+            "Viewport là khu vực trung tâm để dựng và thao tác object.",
+            "Viewport là nơi nhập giá trị transform chính xác.",
+            "Viewport dùng để lưu scene thành file .mb."
+          ],
+          "answer": 1,
+          "explain": "Viewport là vùng nhìn 3D ở giữa màn hình, nơi bạn dựng và thao tác trực tiếp trên object. Danh sách object nằm ở Outliner, còn nhập số thì dùng Channel Box."
+        },
+        {
+          "q": "Chọn phím dùng để frame object đang chọn vào giữa khung hình.",
+          "options": [
+            "A",
+            "Space",
+            "F",
+            "Alt + chuột trái"
+          ],
+          "answer": 2,
+          "explain": "F đưa object đang chọn vào giữa khung hình; A đưa toàn scene vào khung. Alt + chuột trái dùng để xoay góc nhìn."
+        },
+        {
+          "q": "Chọn tổ hợp chuột dùng để tịnh tiến (track) viewport.",
+          "options": [
+            "Alt + chuột giữa",
+            "Alt + chuột trái",
+            "Alt + chuột phải",
+            "Lăn chuột"
+          ],
+          "answer": 0,
+          "explain": "Alt + chuột giữa là track để tịnh tiến viewport. Alt + chuột trái xoay góc nhìn, Alt + chuột phải thu phóng."
+        }
+      ]
+    },
+    "02-quan-ly-scene": {
+      "title": "KIỂM TRA NHANH // QUẢN LÝ SCENE",
+      "questions": [
+        {
+          "q": "Chọn tiền tố dành cho group theo quy ước trong bài.",
+          "options": [
+            "grp_",
+            "lyr_",
+            "prop_",
+            "chr_"
+          ],
+          "answer": 0,
+          "explain": "Bài quy ước group thêm tiền tố grp_, layer thêm lyr_, còn prop_ và chr_ dành cho đạo cụ và nhân vật."
+        },
+        {
+          "q": "Chọn tổ hợp phím dùng để bỏ parent cho object con.",
+          "options": [
+            "P",
+            "Ctrl+G",
+            "Ctrl+Z",
+            "Shift+P"
+          ],
+          "answer": 3,
+          "explain": "Shift+P bỏ parent cho object đang chọn. P dùng để parent nhanh khi chọn con trước, cha sau."
+        },
+        {
+          "q": "Chọn kết quả đúng của Modify > Freeze Transformations.",
+          "options": [
+            "Pivot tự động về tâm bounding box.",
+            "Translate và Rotate về 0, Scale về 1, hình dạng giữ nguyên.",
+            "Toàn bộ history của mesh bị xóa.",
+            "Object được gán vào display layer hiện tại."
+          ],
+          "answer": 1,
+          "explain": "Freeze Transformations đưa Translate, Rotate về 0 và Scale về 1 mà không đổi hình dạng. Center Pivot mới là lệnh đưa pivot về tâm."
+        }
+      ]
+    },
+    "03-transform": {
+      "title": "KIỂM TRA NHANH // TRANSFORM",
+      "questions": [
+        {
+          "q": "Chọn phím bật chế độ chỉnh pivot.",
+          "options": [
+            "W",
+            "E",
+            "D",
+            "R"
+          ],
+          "answer": 2,
+          "explain": "D hoặc Insert đưa vào chế độ chỉnh pivot; nhấn lại D để thoát. W, E, R lần lượt là Move, Rotate, Scale."
+        },
+        {
+          "q": "Chọn phím giữ khi kéo Move để snap vào lưới.",
+          "options": [
+            "X",
+            "C",
+            "V",
+            "Shift"
+          ],
+          "answer": 0,
+          "explain": "Giữ X để snap vào lưới, C để snap vào đường cong và V để snap vào điểm đỉnh. Shift dùng để giữ object thẳng hàng theo trục."
+        },
+        {
+          "q": "Chọn phát biểu đúng về pivot.",
+          "options": [
+            "Pivot mặc định luôn nằm ở gốc tọa độ thế giới.",
+            "Pivot chỉ áp dụng cho joint trong rigging.",
+            "Center Pivot xóa toàn bộ transform của object.",
+            "Pivot là điểm mà object xoay và scale quanh đó."
+          ],
+          "answer": 3,
+          "explain": "Pivot thuộc transform của object và là điểm xoay, scale quanh nó. Mặc định pivot nằm ở tâm hình, không phải gốc tọa độ."
+        }
+      ]
+    },
+    "04-modeling-polygon": {
+      "title": "KIỂM TRA NHANH // MODELING POLYGON",
+      "questions": [
+        {
+          "q": "Chọn tổ hợp phím mở lệnh Extrude.",
+          "options": [
+            "Ctrl+B",
+            "Ctrl+E",
+            "Ctrl+G",
+            "Shift+P"
+          ],
+          "answer": 1,
+          "explain": "Ctrl+E mở Extrude để kéo face tạo hình học mới. Ctrl+B là Bevel, Ctrl+G là group."
+        },
+        {
+          "q": "Chọn phím bật smooth preview trên mesh.",
+          "options": [
+            "1",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": 3,
+          "explain": "Phím 3 bật smooth preview để kiểm tra hình khi chia nhỏ; phím 1 quay lại hiển thị thô."
+        },
+        {
+          "q": "Chọn vai trò chính của edge loop khi dựng hình.",
+          "options": [
+            "Giữ hình dạng khi bật smooth preview.",
+            "Tăng độ phân giải của texture.",
+            "Đổi màu vật liệu trên mesh.",
+            "Khóa camera render vào khung hình."
+          ],
+          "answer": 0,
+          "explain": "Edge loop là chuỗi cạnh chạy quanh mesh, giúp giữ hình khi smooth và tránh góc bị bóp méo."
+        }
+      ]
+    },
+    "05-uv-vat-lieu": {
+      "title": "KIỂM TRA NHANH // UV & VẬT LIỆU",
+      "questions": [
+        {
+          "q": "Chọn phát biểu đúng về UV.",
+          "options": [
+            "UV quyết định hình dáng 3D của mesh.",
+            "UV là tên gọi khác của material trong Hypershade.",
+            "UV là tọa độ 2D ánh xạ bề mặt 3D sang texture.",
+            "UV chỉ dùng khi render bằng Arnold."
+          ],
+          "answer": 2,
+          "explain": "UV là hệ tọa độ 2D quy định texture phủ lên bề mặt 3D. UV không làm thay đổi hình dáng hình học của mesh."
+        },
+        {
+          "q": "Chọn lệnh xếp các UV shell gọn trong khoảng 0–1.",
+          "options": [
+            "UV > Layout",
+            "UV > Unfold",
+            "UV > Automatic Mapping",
+            "UV > UV Editor"
+          ],
+          "answer": 0,
+          "explain": "Layout sắp xếp các shell gọn trong khoảng 0–1 để tận dụng không gian texture. Unfold chỉ trải phẳng từng shell."
+        },
+        {
+          "q": "Chọn material được dùng trong bài để gán cho crate.",
+          "options": [
+            "lambert1",
+            "aiStandardSurface",
+            "blinn1",
+            "phong1"
+          ],
+          "answer": 1,
+          "explain": "Bài dùng Arnold > aiStandardSurface, đổi tên thành mat_crate_01. Đây là shader PBR mặc định khi render bằng Arnold."
+        }
+      ]
+    },
+    "06-anh-sang-render": {
+      "title": "KIỂM TRA NHANH // ÁNH SÁNG & RENDER",
+      "questions": [
+        {
+          "q": "Chọn bộ ba đèn cơ bản trong bài chiếu sáng.",
+          "options": [
+            "ambient, spot, directional",
+            "dome, mesh, point",
+            "area, volume, portal",
+            "key, fill, rim"
+          ],
+          "answer": 3,
+          "explain": "Ba đèn cơ bản là key chiếu chính, fill làm mềm vùng tối và rim tách object khỏi nền."
+        },
+        {
+          "q": "Chọn phím render current frame trong Maya.",
+          "options": [
+            "F5",
+            "F12",
+            "F9",
+            "F11"
+          ],
+          "answer": 1,
+          "explain": "F12 mở RenderView và render frame hiện tại. Đây là cách nhanh nhất để kiểm tra ánh sáng và bố cục."
+        },
+        {
+          "q": "Chọn thông số cần tăng khi ảnh Arnold bị nhiễu hạt.",
+          "options": [
+            "Image Size",
+            "Film Fit",
+            "Camera (AA) samples",
+            "Focal Length"
+          ],
+          "answer": 2,
+          "explain": "Tăng Camera (AA) samples giúp giảm nhiễu nhưng render lâu hơn. Image Size và Focal Length không xử lý nhiễu."
+        }
+      ]
+    },
+    "07-topology-hard-surface": {
+      "title": "KIỂM TRA NHANH // TOPOLOGY",
+      "questions": [
+        {
+          "q": "Chọn phát biểu đúng về support loop.",
+          "options": [
+            "Là vòng cạnh đặt gần cạnh hoặc góc để giữ hình khi subdivide.",
+            "Là vòng cạnh dùng để tăng số lượng material.",
+            "Là lệnh xóa vertex trùng tự động.",
+            "Là tên khác của camera render."
+          ],
+          "answer": 0,
+          "explain": "Support loop giữ cho cạnh không bị bóp méo khi smooth; hai loop đối xứng hai bên cạnh cần giữ là cách làm phổ biến."
+        },
+        {
+          "q": "Chọn yếu tố quyết định độ sắc của cạnh khi có support loop.",
+          "options": [
+            "Số lượng material trên mesh.",
+            "Kích thước của camera render.",
+            "Khoảng cách từ loop đến cạnh, càng gần càng cứng.",
+            "Số frame trong timeline."
+          ],
+          "answer": 2,
+          "explain": "Loop càng gần cạnh thì cạnh càng sắc khi smooth. Với panel, bài gợi ý đặt loop cách cạnh khoảng 1/10 kích thước mặt."
+        },
+        {
+          "q": "Chọn lệnh giữ cảm giác cứng cho mặt phẳng lớn sau khi bevel.",
+          "options": [
+            "Soften Edge",
+            "Harden Edge",
+            "Fill Hole",
+            "Multi-Cut"
+          ],
+          "answer": 1,
+          "explain": "Harden Edge giữ cảm giác cứng cho mặt phẳng lớn, còn Soften Edge làm bóng mượt cho cạnh bo nhỏ."
+        }
+      ]
+    },
+    "08-rigging-co-ban": {
+      "title": "KIỂM TRA NHANH // RIGGING CƠ BẢN",
+      "questions": [
+        {
+          "q": "Chọn thứ tự đúng khi chạy Smooth Bind.",
+          "options": [
+            "Chọn mesh trước, sau đó chọn toàn bộ joint.",
+            "Chọn joint gốc rồi chạy lệnh, không cần chọn mesh.",
+            "Chọn camera rồi chọn mesh.",
+            "Chọn toàn bộ joint trước, sau đó chọn mesh."
+          ],
+          "answer": 3,
+          "explain": "Thứ tự đúng là joint trước, mesh sau, vì joint là cha và mesh là con. Chọn sai thứ tự thì mesh sẽ không đi theo joint."
+        },
+        {
+          "q": "Chọn ý nghĩa của skin weight bằng 0.",
+          "options": [
+            "Joint điều khiển hoàn toàn vùng đó.",
+            "Joint không ảnh hưởng đến vùng đó.",
+            "Mesh bị khóa không thể biến dạng.",
+            "Weight tự động chuẩn hóa về 1."
+          ],
+          "answer": 1,
+          "explain": "Weight 1 nghĩa là joint điều khiển hoàn toàn, còn 0 là không ảnh hưởng. Vùng chuyển tiếp cần giá trị trung gian và được làm mềm."
+        },
+        {
+          "q": "Chọn solver dùng cho tay và chân để kiểm soát hướng gập.",
+          "options": [
+            "ikRPsolver",
+            "ikSCsolver",
+            "ikSplineSolver",
+            "ikSpringSolver"
+          ],
+          "answer": 0,
+          "explain": "Bài dùng ikRPsolver cho tay và chân vì nó kiểm soát hướng gập qua pole vector."
+        }
+      ]
+    },
+    "09-animation-co-ban": {
+      "title": "KIỂM TRA NHANH // ANIMATION",
+      "questions": [
+        {
+          "q": "Chọn phím key toàn bộ transform tại frame hiện tại.",
+          "options": [
+            "K",
+            "W",
+            "S",
+            "E"
+          ],
+          "answer": 2,
+          "explain": "S đặt key cho toàn bộ transform tại frame đang chọn. Muốn key riêng một kênh thì chuột phải lên kênh trong Channel Box."
+        },
+        {
+          "q": "Chọn cách phân biệt đúng giữa timing và spacing.",
+          "options": [
+            "Timing là khoảng cách giữa các key, spacing là khoảng cách vị trí giữa các frame.",
+            "Timing là số frame trong scene, spacing là số key trên curve.",
+            "Timing chỉ dùng cho camera, spacing chỉ dùng cho ánh sáng.",
+            "Timing và spacing là hai tên gọi của cùng một thông số."
+          ],
+          "answer": 0,
+          "explain": "Timing quyết định các key cách nhau bao lâu, spacing quyết định vật di chuyển bao xa mỗi frame. Gần đất cần spacing lớn, gần đỉnh cần spacing nhỏ."
+        },
+        {
+          "q": "Chọn loại tangent nên dùng tại contact để bóng không bị trượt.",
+          "options": [
+            "linear",
+            "spline",
+            "cycle",
+            "flat"
+          ],
+          "answer": 3,
+          "explain": "Tangent flat làm phẳng chuyển động tại điểm chạm, giúp bóng dừng đúng vị trí thay vì trượt."
+        }
+      ]
+    },
+    "10-render-nang-cao": {
+      "title": "KIỂM TRA NHANH // RENDER NÂNG CAO",
+      "questions": [
+        {
+          "q": "Chọn cảm giác hình ảnh của tiêu cự 50 mm.",
+          "options": [
+            "Nén phông mạnh và làm sản phẩm nổi khối.",
+            "Gần với mắt người.",
+            "Phù hợp không gian rộng nhưng dễ méo ở rìa.",
+            "Chỉ dùng cho chụp cận cảnh sản phẩm."
+          ],
+          "answer": 1,
+          "explain": "Bài ghi 50 mm cho cảm giác gần mắt người; 85 mm nén phông, còn 35 mm hợp không gian rộng nhưng dễ méo rìa."
+        },
+        {
+          "q": "Chọn định dạng nên lưu cho hậu kỳ khi render sequence.",
+          "options": [
+            "PNG 8-bit",
+            "JPG chất lượng cao",
+            "MP4 H.264",
+            "EXR 16-bit"
+          ],
+          "answer": 3,
+          "explain": "Bài chọn EXR 16-bit cho hậu kỳ và xuất thêm PNG 8-bit để xem nhanh."
+        },
+        {
+          "q": "Chọn mô tả đúng về AOV.",
+          "options": [
+            "Là tên khác của camera render.",
+            "Là thông số quyết định số frame của sequence.",
+            "Là lớp dữ liệu phụ render riêng như beauty, shadow hoặc Z.",
+            "Là material mặc định của Arnold."
+          ],
+          "answer": 2,
+          "explain": "AOV tách các lớp như beauty, diffuse, specular, shadow và Z thành file riêng để hậu kỳ."
+        }
+      ]
+    },
+    "11-rigging-nang-cao": {
+      "title": "KIỂM TRA NHANH // RIGGING NÂNG CAO",
+      "questions": [
+        {
+          "q": "Chọn tên thuộc tính dùng làm switch IK/FK trong bài.",
+          "options": [
+            "ikFk",
+            "fk_ik",
+            "ikSwitch",
+            "blendIk"
+          ],
+          "answer": 0,
+          "explain": "Bài thêm thuộc tính ikFk kiểu float, giá trị 0 đến 1, rồi dùng set driven key để khóa trọng số constraint."
+        },
+        {
+          "q": "Chọn vị trí hợp lý cho pole vector của tay.",
+          "options": [
+            "Nằm ngay tại elbow.",
+            "Nằm ngang với elbow.",
+            "Phía sau elbow, xa và cao hơn một chút.",
+            "Nằm bên trong mesh cánh tay."
+          ],
+          "answer": 2,
+          "explain": "Pole vector nên ở phía sau elbow, xa và cao hơn một chút để hướng gập ổn định, tránh lật khi handle đi qua mặt phẳng."
+        },
+        {
+          "q": "Chọn lệnh chuẩn hóa tổng ảnh hưởng của các joint bằng 1.",
+          "options": [
+            "cmds.delete(ch=True)",
+            "cmds.NormalizeWeights(mesh)",
+            "cmds.FreezeTransformations()",
+            "cmds.OrientJoint(orient='xyz')"
+          ],
+          "answer": 1,
+          "explain": "NormalizeWeights đảm bảo tổng weight của các joint trên mỗi vertex bằng 1, tránh mesh co lại khi cử động."
+        }
+      ]
+    },
+    "12-simulation-vfx": {
+      "title": "KIỂM TRA NHANH // SIMULATION & VFX",
+      "questions": [
+        {
+          "q": "Chọn node giữ trọng lực và trường dùng chung cho nCloth và nParticles.",
+          "options": [
+            "nCloth",
+            "nucleus",
+            "nParticle",
+            "mesh"
+          ],
+          "answer": 1,
+          "explain": "Nucleus giữ trọng lực và các trường dùng chung; mọi sim trong cùng không gian nên chia sẻ nucleus."
+        },
+        {
+          "q": "Chọn công cụ dùng để ghim cạnh trên của vải vào cột.",
+          "options": [
+            "Create nCloth",
+            "turbulence",
+            "Create Disk Cache",
+            "Pin constraint"
+          ],
+          "answer": 3,
+          "explain": "Pin constraint ghim các vertex sát cột để vải không rơi tự do. Nếu không pin, vải sẽ rơi khỏi vị trí."
+        },
+        {
+          "q": "Chọn cách xử lý khi sim bị jitter do collision thickness quá nhỏ.",
+          "options": [
+            "Tăng thickness của collider, tăng substeps và làm sạch non-manifold.",
+            "Giảm mass và tắt nucleus.",
+            "Xóa cache rồi chạy lại mà không đổi tham số.",
+            "Tăng gravity lên mức tối đa."
+          ],
+          "answer": 0,
+          "explain": "Jitter thường do collision thickness nhỏ, substeps thấp hoặc mesh collider xấu. Tăng thickness, substeps 3–5 và dọn non-manifold là cách xử lý."
+        }
+      ]
+    },
+    "13-python-tool": {
+      "title": "KIỂM TRA NHANH // PYTHON TOOL",
+      "questions": [
+        {
+          "q": "Chọn phiên bản Python mà Maya 2023.3 sử dụng.",
+          "options": [
+            "Python 2.7",
+            "Python 2",
+            "Python 3",
+            "Python 4"
+          ],
+          "answer": 2,
+          "explain": "Maya 2023.3 dùng Python 3, nên cú pháp print và string hiện đại đều dùng được."
+        },
+        {
+          "q": "Chọn cặp lệnh bọc undo cho cả loạt đổi tên.",
+          "options": [
+            "cmds.undoInfo(openChunk=True) và closeChunk trong finally",
+            "cmds.undo() và cmds.redo()",
+            "cmds.delete(ch=True) và cmds.undoInfo()",
+            "cmds.rename() và cmds.warning()"
+          ],
+          "answer": 0,
+          "explain": "Mở undo chunk trước vòng lặp và đóng trong finally để một lần Ctrl+Z hoàn tác cả loạt, kể cả khi script gặp lỗi."
+        },
+        {
+          "q": "Chọn trường hợp nên dùng OpenMaya API thay maya.cmds.",
+          "options": [
+            "Đổi tên vài object đang chọn.",
+            "Tạo một cube đơn giản.",
+            "Lưu scene thành file .mb.",
+            "Đọc dữ liệu lớn như hàng nghìn vertex hoặc mesh."
+          ],
+          "answer": 3,
+          "explain": "cmds phù hợp cho thao tác scene thông thường; API nhanh hơn khi đọc dữ liệu lớn. Với tool rename nhỏ, cmds là đủ."
+        }
+      ]
+    },
+    "14-pipeline-toi-uu": {
+      "title": "KIỂM TRA NHANH // PIPELINE & TỐI ƯU",
+      "questions": [
+        {
+          "q": "Chọn lý do nên reference asset thay vì import vào shot.",
+          "options": [
+            "Reference làm file nhẹ hơn vì không chứa hình học.",
+            "Reference tự động giảm số vertex của asset.",
+            "Reference khóa vĩnh viễn mọi chỉnh sửa trên asset.",
+            "Reference giữ liên kết tới file gốc và cho phép cập nhật sau."
+          ],
+          "answer": 3,
+          "explain": "Reference giữ liên kết tới file gốc nên khi asset được cập nhật, shot cũng nhận thay đổi. Import thì mất liên kết này."
+        },
+        {
+          "q": "Chọn vai trò của namespace khi reference nhiều scene.",
+          "options": [
+            "Tự động xóa history của mọi mesh.",
+            "Tránh trùng tên giữa các object từ nhiều scene.",
+            "Tăng tốc độ render Arnold.",
+            "Thay thế hoàn toàn display layer."
+          ],
+          "answer": 1,
+          "explain": "Namespace thêm tiền tố để object từ các reference khác nhau không trùng tên, ví dụ chr_hero:geo_body."
+        },
+        {
+          "q": "Chọn lệnh xóa history cho mesh đã chốt.",
+          "options": [
+            "cmds.OptimizeScene()",
+            "cmds.FreezeTransformations()",
+            "cmds.delete(ch=True)",
+            "cmds.playblast()"
+          ],
+          "answer": 2,
+          "explain": "cmds.delete(ch=True) xóa construction history. Chỉ chạy trên mesh đã chốt và kiểm tra dependency trước khi xóa."
+        }
+      ]
+    },
+    "15-portfolio-review": {
+      "title": "KIỂM TRA NHANH // PORTFOLIO & REVIEW",
+      "questions": [
+        {
+          "q": "Chọn độ dài phù hợp cho reel portfolio.",
+          "options": [
+            "60–90 giây",
+            "10–20 giây",
+            "3–5 phút",
+            "Trên 10 phút"
+          ],
+          "answer": 0,
+          "explain": "Bài khuyến nghị reel dài 60–90 giây, mở bằng piece mạnh nhất và mỗi piece khoảng 20–25 giây."
+        },
+        {
+          "q": "Chọn cách mở đầu reel theo hướng dẫn trong bài.",
+          "options": [
+            "Mở bằng title card dài 10 giây.",
+            "Mở bằng phần breakdown chi tiết nhất.",
+            "Mở bằng piece mạnh nhất trong 5 giây đầu.",
+            "Mở bằng danh sách toàn bộ phần mềm đã dùng."
+          ],
+          "answer": 2,
+          "explain": "Năm giây đầu nên dành cho piece mạnh nhất để giữ người xem; title card chỉ khoảng 2 giây."
+        },
+        {
+          "q": "Chọn nội dung nên có trong PDF one-pager.",
+          "options": [
+            "Toàn bộ ảnh của mọi piece từng làm.",
+            "Tên, vai trò, phần mềm, ba thumbnail, một breakdown và liên hệ.",
+            "Chỉ link reel và không có thông tin liên hệ.",
+            "File blend hoặc scene gốc để nhà tuyển dụng mở."
+          ],
+          "answer": 1,
+          "explain": "One-pager gọn gồm tên, vai trò, phần mềm, ba thumbnail, một breakdown và thông tin liên hệ, dung lượng dưới 10 MB."
+        }
+      ]
+    }
+  }
+}

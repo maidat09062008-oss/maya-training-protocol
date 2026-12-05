@@ -1,0 +1,1470 @@
+{
+  "version": 1,
+  "checked": "2026-12-05",
+  "sources": [
+    {
+      "id": "maya-2023-help",
+      "title": "Maya 2023 User Guide",
+      "url": "https://help.autodesk.com/view/MAYAUL/2023/ENU/",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Cổng tra cứu chính thức của Maya 2023; mở User Guide theo từ khóa cần học.",
+      "lessons": [
+        "01-lam-quen-giao-dien",
+        "02-quan-ly-scene",
+        "03-transform",
+        "04-modeling-polygon",
+        "05-uv-vat-lieu",
+        "06-anh-sang-render",
+        "07-topology-hard-surface",
+        "08-rigging-co-ban",
+        "09-animation-co-ban",
+        "10-render-nang-cao",
+        "11-rigging-nang-cao",
+        "12-simulation-vfx",
+        "13-python-tool",
+        "14-pipeline-toi-uu",
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "maya-command-reference-2023",
+      "title": "Maya 2023 Python Command Reference",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/index_all.html",
+      "publisher": "Autodesk",
+      "type": "reference",
+      "lang": "en",
+      "level": [
+        3,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Danh mục toàn bộ lệnh Python của Maya 2023; tra tên lệnh, cú pháp và flag.",
+      "lessons": [
+        "13-python-tool",
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "maya-node-reference-2023",
+      "title": "Maya 2023 Node Reference",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/index_all.html",
+      "publisher": "Autodesk",
+      "type": "reference",
+      "lang": "en",
+      "level": [
+        1,
+        2,
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Danh mục node và thuộc tính trong Maya 2023; tra khi cần hiểu dữ liệu trong scene.",
+      "lessons": [
+        "02-quan-ly-scene",
+        "05-uv-vat-lieu",
+        "07-topology-hard-surface",
+        "08-rigging-co-ban",
+        "09-animation-co-ban",
+        "10-render-nang-cao",
+        "12-simulation-vfx"
+      ]
+    },
+    {
+      "id": "arnold-for-maya-help",
+      "title": "Arnold for Maya User Guide",
+      "url": "https://help.autodesk.com/view/ARNOL/ENU/",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2,
+        4
+      ],
+      "version_fit": "close",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Hướng dẫn chính thức Arnold for Maya: shader, ánh sáng, AOV và quy trình render.",
+      "lessons": [
+        "06-anh-sang-render",
+        "10-render-nang-cao",
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "cmd-polycube",
+      "title": "polyCube command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyCube.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo và chỉnh polygon cube bằng lệnh; nền tảng cho bài modeling đầu tiên.",
+      "lessons": [
+        "01-lam-quen-giao-dien",
+        "04-modeling-polygon"
+      ]
+    },
+    {
+      "id": "cmd-xform",
+      "title": "xform command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/xform.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Di chuyển, xoay và scale object bằng lệnh; hiểu transform ngoài thao tác chuột.",
+      "lessons": [
+        "01-lam-quen-giao-dien",
+        "03-transform"
+      ]
+    },
+    {
+      "id": "cmd-hotkeyset",
+      "title": "hotkeySet command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/hotkeySet.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Quản lý bộ phím tắt trong Maya; dùng để tra và tùy chỉnh hotkey.",
+      "lessons": [
+        "01-lam-quen-giao-dien"
+      ]
+    },
+    {
+      "id": "cmd-hotkey",
+      "title": "hotkey command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/hotkey.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Gán lệnh vào phím tắt; xem cách Maya lưu và kiểm tra hotkey.",
+      "lessons": [
+        "01-lam-quen-giao-dien"
+      ]
+    },
+    {
+      "id": "cmd-group",
+      "title": "group command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/group.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Nhóm object để quản lý scene gọn và giữ cấu trúc Outliner.",
+      "lessons": [
+        "02-quan-ly-scene"
+      ]
+    },
+    {
+      "id": "cmd-rename",
+      "title": "rename command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/rename.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đổi tên object, node và thuộc tính; bước bắt buộc để scene dễ bảo trì.",
+      "lessons": [
+        "02-quan-ly-scene",
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-parent",
+      "title": "parent command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/parent.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đặt object vào cha mới mà vẫn giữ vị trí; dùng khi tổ chức hierarchy.",
+      "lessons": [
+        "02-quan-ly-scene"
+      ]
+    },
+    {
+      "id": "cmd-namespace",
+      "title": "namespace command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/namespace.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo namespace để tách object và tránh trùng tên khi ghép scene.",
+      "lessons": [
+        "02-quan-ly-scene",
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-file",
+      "title": "file command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/file.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Mở, lưu và quản lý file scene; nền tảng cho quy trình lưu trữ.",
+      "lessons": [
+        "02-quan-ly-scene",
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-setattr",
+      "title": "setAttr command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/setAttr.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Gán giá trị thuộc tính bằng lệnh; dùng nhiều trong script và setup scene.",
+      "lessons": [
+        "03-transform",
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-makeidentity",
+      "title": "makeIdentity command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/makeIdentity.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đưa transform về giá trị nhận diện; hỗ trợ xử lý pivot và scale.",
+      "lessons": [
+        "03-transform"
+      ]
+    },
+    {
+      "id": "cmd-freeze",
+      "title": "freeze command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/freeze.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đóng băng transform để đưa thông số về 0 mà không đổi hình dạng.",
+      "lessons": [
+        "03-transform"
+      ]
+    },
+    {
+      "id": "cmd-polyextrudefacet",
+      "title": "polyExtrudeFacet command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyExtrudeFacet.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Extrude face để tạo hình khối mới; lệnh cốt lõi của modeling polygon.",
+      "lessons": [
+        "04-modeling-polygon"
+      ]
+    },
+    {
+      "id": "cmd-polybevel3",
+      "title": "polyBevel3 command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyBevel3.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Bevel cạnh để bo góc và kiểm soát highlight; dùng cho hard-surface.",
+      "lessons": [
+        "04-modeling-polygon",
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "cmd-polycut",
+      "title": "polyCut command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyCut.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Cắt face để thêm cạnh hoặc tách hình; thao tác chỉnh topology.",
+      "lessons": [
+        "04-modeling-polygon",
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "cmd-polymergevertex",
+      "title": "polyMergeVertex command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyMergeVertex.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Gộp vertex trùng để làm sạch mesh sau khi dựng hình.",
+      "lessons": [
+        "04-modeling-polygon",
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "cmd-polysmooth",
+      "title": "polySmooth command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polySmooth.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Làm mượt mesh; cần hiểu ảnh hưởng của smooth lên topology.",
+      "lessons": [
+        "04-modeling-polygon",
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "cmd-polymirrorface",
+      "title": "polyMirrorFace command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyMirrorFace.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đối xứng face để dựng mô hình cân đối nhanh.",
+      "lessons": [
+        "04-modeling-polygon"
+      ]
+    },
+    {
+      "id": "cmd-polyautoprojection",
+      "title": "polyAutoProjection command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyAutoProjection.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo UV tự động cho mesh; bước đầu khi chưa cần UV thủ công.",
+      "lessons": [
+        "05-uv-vat-lieu"
+      ]
+    },
+    {
+      "id": "cmd-polymapcut",
+      "title": "polyMapCut command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyMapCut.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Cắt UV shell để trải phẳng bề mặt trước khi layout.",
+      "lessons": [
+        "05-uv-vat-lieu"
+      ]
+    },
+    {
+      "id": "cmd-polymapsew",
+      "title": "polyMapSew command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyMapSew.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Nối UV shell bị cắt; giúp texture liền mạch qua đường may.",
+      "lessons": [
+        "05-uv-vat-lieu"
+      ]
+    },
+    {
+      "id": "cmd-hypershade",
+      "title": "hyperShade command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/hyperShade.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Mở HyperShade để tạo, gán và chỉnh vật liệu trong Maya.",
+      "lessons": [
+        "05-uv-vat-lieu"
+      ]
+    },
+    {
+      "id": "cmd-uvsnapshot",
+      "title": "uvSnapshot command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/uvSnapshot.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Xuất ảnh UV layout để vẽ texture bên ngoài Maya.",
+      "lessons": [
+        "05-uv-vat-lieu"
+      ]
+    },
+    {
+      "id": "cmd-directionallight",
+      "title": "directionalLight command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/directionalLight.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo directional light mô phỏng mặt trời; quan trọng trong lighting 3 điểm.",
+      "lessons": [
+        "06-anh-sang-render"
+      ]
+    },
+    {
+      "id": "cmd-pointlight",
+      "title": "pointLight command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/pointLight.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo point light tỏa đều; dùng cho đèn phụ và ánh sáng nội thất.",
+      "lessons": [
+        "06-anh-sang-render"
+      ]
+    },
+    {
+      "id": "cmd-spotlight",
+      "title": "spotLight command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/spotLight.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo spot light có hướng và góc mở; dùng cho key light.",
+      "lessons": [
+        "06-anh-sang-render"
+      ]
+    },
+    {
+      "id": "cmd-rendersettings",
+      "title": "renderSettings command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/renderSettings.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Mở cửa sổ Render Settings; đặt engine, độ phân giải và sampling.",
+      "lessons": [
+        "06-anh-sang-render",
+        "10-render-nang-cao",
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "cmd-batchrender",
+      "title": "batchRender command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/batchRender.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Render hàng loạt ra file; dùng cho animation và bản final.",
+      "lessons": [
+        "06-anh-sang-render",
+        "10-render-nang-cao",
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "cmd-render",
+      "title": "render command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/render.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Render khung hình hiện tại; kiểm tra ánh sáng và shader trước khi render cuối.",
+      "lessons": [
+        "10-render-nang-cao",
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "cmd-polynormal",
+      "title": "polyNormal command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyNormal.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Kiểm tra và đảo hướng pháp tuyến; lỗi thường gặp khi modeling.",
+      "lessons": [
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "cmd-polyclean",
+      "title": "polyClean command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyClean.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Dọn dữ liệu polygon thừa; giúp mesh nhẹ và ổn định hơn.",
+      "lessons": [
+        "07-topology-hard-surface",
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-polyretopo",
+      "title": "polyRetopo command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyRetopo.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Retopology mesh; công cụ cho hard-surface và game asset.",
+      "lessons": [
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "cmd-polyreduce",
+      "title": "polyReduce command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/polyReduce.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Giảm số face; dùng khi tối ưu asset cho realtime.",
+      "lessons": [
+        "07-topology-hard-surface",
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-joint",
+      "title": "joint command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/joint.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo joint trong skeleton; bước đầu của rigging.",
+      "lessons": [
+        "08-rigging-co-ban",
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-skincluster",
+      "title": "skinCluster command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/skinCluster.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Gán skin và quản lý weight; lệnh chính khi bind mesh vào joint.",
+      "lessons": [
+        "08-rigging-co-ban",
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-bindskin",
+      "title": "bindSkin command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/bindSkin.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Bind mesh vào skeleton; chọn chế độ bind phù hợp.",
+      "lessons": [
+        "08-rigging-co-ban"
+      ]
+    },
+    {
+      "id": "cmd-ikhandle",
+      "title": "ikHandle command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/ikHandle.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo IK handle cho chain; dùng cho tay, chân và dây.",
+      "lessons": [
+        "08-rigging-co-ban",
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-parentconstraint",
+      "title": "parentConstraint command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Ràng buộc vị trí và hướng; giữ object bám theo đối tượng khác.",
+      "lessons": [
+        "08-rigging-co-ban"
+      ]
+    },
+    {
+      "id": "cmd-orientconstraint",
+      "title": "orientConstraint command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/orientConstraint.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Ràng buộc hướng xoay; hữu ích khi rig phụ kiện.",
+      "lessons": [
+        "08-rigging-co-ban"
+      ]
+    },
+    {
+      "id": "cmd-setkeyframe",
+      "title": "setKeyframe command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/setKeyframe.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đặt keyframe cho thuộc tính; nền tảng của animation.",
+      "lessons": [
+        "09-animation-co-ban"
+      ]
+    },
+    {
+      "id": "cmd-keyframe",
+      "title": "keyframe command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/keyframe.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Chỉnh keyframe hàng loạt; hỗ trợ retime và dọn curve.",
+      "lessons": [
+        "09-animation-co-ban"
+      ]
+    },
+    {
+      "id": "cmd-playblast",
+      "title": "playblast command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/playblast.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Xuất preview nhanh từ viewport; dùng để review animation và portfolio.",
+      "lessons": [
+        "09-animation-co-ban",
+        "14-pipeline-toi-uu",
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "cmd-createrenderlayer",
+      "title": "createRenderLayer command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/createRenderLayer.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo render layer để tách pass; bước đầu của render nâng cao.",
+      "lessons": [
+        "10-render-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-editrenderlayerglobals",
+      "title": "editRenderLayerGlobals command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/editRenderLayerGlobals.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Điều khiển render layer đang active; tránh render nhầm layer.",
+      "lessons": [
+        "10-render-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-polevectorconstraint",
+      "title": "poleVectorConstraint command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/poleVectorConstraint.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Giữ pole vector ổn định cho IK; tránh chain bị lật khi animate.",
+      "lessons": [
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-setdrivenkeyframe",
+      "title": "setDrivenKeyframe command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/setDrivenKeyframe.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2,
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo driven key để điều khiển thuộc tính này bằng thuộc tính khác.",
+      "lessons": [
+        "09-animation-co-ban",
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-blendtwoattr",
+      "title": "blendTwoAttr command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/blendTwoAttr.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Trộn hai thuộc tính; dùng cho IK/FK switch và blend shape.",
+      "lessons": [
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-skinpercent",
+      "title": "skinPercent command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/skinPercent.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Gán và chuẩn hóa weight theo tỷ lệ; kiểm tra biến dạng mesh.",
+      "lessons": [
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-copyskinweights",
+      "title": "copySkinWeights command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/copySkinWeights.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Sao chép weight giữa mesh; tăng tốc rig các chi tiết giống nhau.",
+      "lessons": [
+        "11-rigging-nang-cao"
+      ]
+    },
+    {
+      "id": "cmd-cachefile",
+      "title": "cacheFile command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/cacheFile.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Quản lý cache mô phỏng; giúp phát lại và render ổn định.",
+      "lessons": [
+        "12-simulation-vfx"
+      ]
+    },
+    {
+      "id": "cmd-adddynamic",
+      "title": "addDynamic command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/addDynamic.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Gắn thuộc tính động cho object; bước khởi tạo simulation.",
+      "lessons": [
+        "12-simulation-vfx"
+      ]
+    },
+    {
+      "id": "cmd-undoinfo",
+      "title": "undoInfo command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/undoInfo.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Mở và đóng undo chunk trong script; tránh Ctrl+Z làm hỏng cả loạt.",
+      "lessons": [
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-scriptjob",
+      "title": "scriptJob command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/scriptJob.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Đăng ký callback theo sự kiện scene; dùng để tự động hóa tool.",
+      "lessons": [
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-evaldeferred",
+      "title": "evalDeferred command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/evalDeferred.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Trì hoãn lệnh đến cuối hàng đợi UI; tránh lỗi khi mở tool.",
+      "lessons": [
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-scripteditorinfo",
+      "title": "scriptEditorInfo command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/scriptEditorInfo.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Điều khiển Script Editor; hỗ trợ debug và log lệnh.",
+      "lessons": [
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-loadplugin",
+      "title": "loadPlugin command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/loadPlugin.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Nạp plugin bằng script; cần cho tool phụ thuộc plugin.",
+      "lessons": [
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-optionvar",
+      "title": "optionVar command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/optionVar.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Lưu tùy chọn tool vào preference; hữu ích khi viết tool nhỏ.",
+      "lessons": [
+        "13-python-tool"
+      ]
+    },
+    {
+      "id": "cmd-reference",
+      "title": "reference command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/reference.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo reference thay vì import; giữ scene nhẹ và cập nhật được.",
+      "lessons": [
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-locknode",
+      "title": "lockNode command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/lockNode.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Khóa node hoặc thuộc tính; bảo vệ rig và scene khỏi sửa nhầm.",
+      "lessons": [
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-constructionhistory",
+      "title": "constructionHistory command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/constructionHistory.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Bật tắt construction history; ảnh hưởng dung lượng và độ linh hoạt.",
+      "lessons": [
+        "14-pipeline-toi-uu"
+      ]
+    },
+    {
+      "id": "cmd-camera",
+      "title": "camera command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/camera.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Tạo và chỉnh camera; kiểm soát góc máy cho portfolio.",
+      "lessons": [
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "cmd-viewcamera",
+      "title": "viewCamera command — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/CommandsPython/viewCamera.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        4
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Điều khiển camera viewport; dùng khi review và playblast.",
+      "lessons": [
+        "15-portfolio-review"
+      ]
+    },
+    {
+      "id": "node-transform",
+      "title": "transform node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/transform.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Node transform chứa translate, rotate, scale; gốc của mọi object.",
+      "lessons": [
+        "03-transform"
+      ]
+    },
+    {
+      "id": "node-mesh",
+      "title": "mesh node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/mesh.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1,
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Node mesh lưu hình học polygon; dùng khi kiểm tra topology.",
+      "lessons": [
+        "04-modeling-polygon",
+        "07-topology-hard-surface"
+      ]
+    },
+    {
+      "id": "node-standard-surface",
+      "title": "standardSurface node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/standardSurface.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        1
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Shader standardSurface của Arnold; nền tảng cho vật liệu PBR.",
+      "lessons": [
+        "05-uv-vat-lieu",
+        "06-anh-sang-render"
+      ]
+    },
+    {
+      "id": "node-anim-curve-ta",
+      "title": "animCurveTA node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/animCurveTA.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        2
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Node animation curve dạng angle; hiểu cách Maya lưu key xoay.",
+      "lessons": [
+        "09-animation-co-ban"
+      ]
+    },
+    {
+      "id": "node-ncloth",
+      "title": "nCloth node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/nCloth.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Node nCloth mô phỏng vải; thuộc tính quyết định độ rũ và độ dày.",
+      "lessons": [
+        "12-simulation-vfx"
+      ]
+    },
+    {
+      "id": "node-nparticle",
+      "title": "nParticle node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/nParticle.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Node nParticle mô phỏng hạt; dùng cho khói, bụi và hiệu ứng.",
+      "lessons": [
+        "12-simulation-vfx"
+      ]
+    },
+    {
+      "id": "node-nucleus",
+      "title": "nucleus node — Maya 2023",
+      "url": "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/Nodes/nucleus.html",
+      "publisher": "Autodesk",
+      "type": "official-doc",
+      "lang": "en",
+      "level": [
+        3
+      ],
+      "version_fit": "exact",
+      "reliability": "A",
+      "license_note": "Tài liệu chính thức của Autodesk; chỉ lưu liên kết, không sao chép nội dung.",
+      "checked_date": "2026-12-05",
+      "note": "Node nucleus quản lý solver cho nCloth và nParticle.",
+      "lessons": [
+        "12-simulation-vfx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1573 @@
+{
+  "meta": {
+    "version": 1,
+    "updated": "2026-12-02",
+    "maya": "2023.3"
+  },
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Cơ bản",
+      "en": "Beginner",
+      "description": "Làm quen giao diện, quản lý scene, transform, modeling polygon, UV, vật liệu và render Arnold. Mục tiêu: tự dựng và render một prop đơn giản.",
+      "lessons": [
+        {
+          "slug": "01-lam-quen-giao-dien",
+          "title": "Làm quen giao diện & điều hướng viewport",
+          "duration": 45,
+          "status": "available"
+        },
+        {
+          "slug": "02-quan-ly-scene",
+          "title": "Quản lý scene: Outliner, đặt tên, group, layer",
+          "duration": 40,
+          "status": "available"
+        },
+        {
+          "slug": "03-transform",
+          "title": "Transform: Move, Rotate, Scale & pivot",
+          "duration": 45,
+          "status": "available"
+        },
+        {
+          "slug": "04-modeling-polygon",
+          "title": "Modeling polygon cơ bản: Extrude, Bevel, Multi-Cut",
+          "duration": 60,
+          "status": "available"
+        },
+        {
+          "slug": "05-uv-vat-lieu",
+          "title": "UV & vật liệu cơ bản với Hypershade",
+          "duration": 60,
+          "status": "available"
+        },
+        {
+          "slug": "06-anh-sang-render",
+          "title": "Ánh sáng 3 điểm & render Arnold",
+          "duration": 60,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "name": "Trung cấp",
+      "en": "Intermediate",
+      "description": "Đi sâu vào topology hard-surface, rigging và animation cơ bản. Mục tiêu: dựng asset sạch, rig được nhân vật đơn giản và biết cách render nâng cao.",
+      "lessons": [
+        {
+          "slug": "07-topology-hard-surface",
+          "title": "Topology & hard-surface: support loop, bevel",
+          "duration": 75,
+          "status": "available"
+        },
+        {
+          "slug": "08-rigging-co-ban",
+          "title": "Rigging cơ bản: joint, skin, IK",
+          "duration": 75,
+          "status": "available"
+        },
+        {
+          "slug": "09-animation-co-ban",
+          "title": "Animation cơ bản: keyframe & Graph Editor",
+          "duration": 60,
+          "status": "available"
+        },
+        {
+          "slug": "10-render-nang-cao",
+          "title": "Render nâng cao: render layer, AOV, Arnold",
+          "duration": 75,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Nâng cao",
+      "en": "Advanced",
+      "description": "Rigging nâng cao, simulation và Python. Mục tiêu: tự động hóa công việc lặp lại và xử lý hiệu ứng phức tạp.",
+      "lessons": [
+        {
+          "slug": "11-rigging-nang-cao",
+          "title": "Rigging nâng cao: IK/FK, set driven key",
+          "duration": 90,
+          "status": "available"
+        },
+        {
+          "slug": "12-simulation-vfx",
+          "title": "Simulation & VFX: nCloth, nParticles",
+          "duration": 90,
+          "status": "available"
+        },
+        {
+          "slug": "13-python-tool",
+          "title": "Python scripting & tool cơ bản",
+          "duration": 90,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Chuyên nghiệp",
+      "en": "Senior",
+      "description": "Pipeline, tối ưu scene và quy trình review. Mục tiêu: làm việc như một artist trong studio, bàn giao asset đúng chuẩn.",
+      "lessons": [
+        {
+          "slug": "14-pipeline-toi-uu",
+          "title": "Pipeline, versioning & tối ưu scene",
+          "duration": 90,
+          "status": "available"
+        },
+        {
+          "slug": "15-portfolio-review",
+          "title": "Portfolio & quy trình review chuyên nghiệp",
+          "duration": 90,
+          "status": "available"
+        }
+      ]
+    }
+  ],
+  "lessons": {
+    "01-lam-quen-giao-dien": {
+      "slug": "01-lam-quen-giao-dien",
+      "title": "Làm quen giao diện & điều hướng viewport",
+      "level": "beginner",
+      "order": 1,
+      "duration": 45,
+      "summary": "Mở Maya lần đầu, nhận diện bảng chính, điều hướng viewport và tạo object đầu tiên.",
+      "objectives": [
+        "Nhận diện viewport, Shelf, Channel Box, Attribute Editor, Outliner.",
+        "Xoay, tịnh tiến, thu phóng viewport bằng chuột và phím tắt.",
+        "Tạo cube từ menu Create, đổi tên và nhập transform chính xác.",
+        "Lưu scene .mb vào thư mục dự án."
+      ],
+      "sections": [
+        {
+          "heading": "Bố cục màn hình khi mở Maya 2023.3",
+          "body": "<p>Mở Maya 2023.3, bạn sẽ thấy rất nhiều bảng, nhưng chỉ cần nhớ năm khu vực. Ở giữa là <strong>vùng nhìn (viewport)</strong> — nơi bạn dựng và thao tác object. Phía trên là <strong>kệ công cụ (Shelf)</strong> với các tab Modeling, Rigging, Animation, Rendering. Bên trái là <strong>hộp công cụ (Tool Box)</strong> gồm Select, Move, Rotate, Scale. Bên phải là <strong>hộp kênh (Channel Box)</strong> và <strong>trình soạn thảo thuộc tính (Attribute Editor)</strong> nằm chung một nhóm tab. Dưới cùng là <strong>thanh thời gian (Time Slider)</strong>, dòng lệnh (Command Line) và dải playback.</p><p>Góc trên bên phải mặc định là <strong>Outliner</strong> — danh sách mọi object trong scene. Nếu lỡ đóng bảng, mở lại bằng menu <code>Windows &gt; Outliner</code> hoặc <code>Windows &gt; General Editors &gt; Channel Box / Layer Editor</code>. Nhấn giữ chuột phải lên tên tab để tách bảng thành cửa sổ riêng, kéo lại khi cần.</p><ul><li>Nhấn <code>Space</code> khi trỏ chuột trong viewport để phóng to, nhấn lần nữa để trở lại bốn khung nhìn.</li><li>Nhấn <code>Ctrl+A</code> để mở Attribute Editor cho object đang chọn.</li><li>Bỏ tick <code>Display &gt; Wireframe on Shaded</code> để nhìn khối sạch hơn khi dựng hình.</li></ul>"
+        },
+        {
+          "heading": "Điều hướng viewport",
+          "body": "<p>Ba thao tác bạn dùng hàng ngày: <code>Alt + chuột trái</code> để xoay góc nhìn (tumble), <code>Alt + chuột giữa</code> để tịnh tiến (track), <code>Alt + chuột phải</code> để thu phóng (dolly). Lăn chuột cũng zoom được nhưng dễ nhảy; Alt + chuột phải mượt hơn khi soi chi tiết.</p><p><code>F</code> đưa object đang chọn vào giữa khung hình, <code>A</code> đưa toàn scene vào khung. Phím <code>4</code> chuyển khung dây (wireframe), <code>5</code> quay lại đổ bóng (shaded), <code>6</code> hiện texture. Nếu camera bị lạc, chọn object trong Outliner rồi nhấn F là về đúng chỗ. Với viewport bốn khung, rê chuột vào khung bạn muốn rồi thao tác; khung đang active có viền sáng.</p>"
+        },
+        {
+          "heading": "Tạo object đầu tiên",
+          "body": "<p>Tạo khối cơ bản bằng <code>Create &gt; Polygon Primitives &gt; Cube</code>. Bấm vào ô vuông nhỏ bên phải dòng Cube để mở <strong>Polygon Cube Options</strong>, đặt Width, Height, Depth trước khi tạo. Object mới xuất hiện ở gốc tọa độ và đang được chọn.</p><p>Đổi tên ngay: double-click tên object trong Outliner hoặc trong Channel Box, gõ <code>prop_crate_01</code>, nhấn Enter. Dùng <code>W</code> để move, <code>E</code> để rotate, <code>R</code> để scale. Muốn chính xác tuyệt đối thì nhập số vào Channel Box: Translate Y = 0.5 để đáy cube nằm trên lưới. Nếu object bị biến dạng ngoài ý muốn, chọn <code>Modify &gt; Reset Transformations</code>.</p>"
+        },
+        {
+          "heading": "Lưu scene đúng cách",
+          "body": "<p>Lưu ngay từ object đầu tiên, đừng đợi đến cuối bài. Dùng <code>File &gt; Save Scene As</code>, chọn thư mục dự án, đặt tên <code>bai01_tenban.mb</code>. Định dạng <strong>Maya Binary (.mb)</strong> nhỏ và nhanh; <strong>Maya ASCII (.ma)</strong> đọc được bằng text editor, hữu ích khi cần so sánh phiên bản. Từ lần sau chỉ cần <code>Ctrl+S</code>.</p><p>Một thói quen tốt: trước khi lưu, kiểm tra Outliner chỉ có object mình tạo, không có rác từ thử nghiệm. Nếu có, chọn và nhấn Delete. Cuối bài, bạn phải mở lại được file và thấy đúng object với đúng tên.</p><ul><li>Tên file không dấu, không khoảng trắng.</li><li>Lưu trong thư mục dự án, không lưu lên Desktop hay ổ hệ thống.</li><li>Mỗi bài một file riêng để dễ quay lại.</li></ul><p>Nếu chuột có nút giữa, hãy tập dùng thay vì lăn chuột: camera ổn định hơn và ít bị zoom quá đà.</p><p>Trước khi đóng Maya, nhấn <code>Ctrl+S</code> lần cuối và mở lại file để chắc chắn dữ liệu đã lưu đúng. Tên file nên có số bài để sắp xếp đúng thứ tự khi học.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Tạo và định vị crate đầu tiên",
+        "brief": "Tạo một cube, đổi tên, đặt đáy chạm lưới và lưu scene đúng chuẩn.",
+        "steps": [
+          "Mở File > New Scene để bắt đầu scene trống.",
+          "Chọn Create > Polygon Primitives > Cube, đổi tên object thành prop_crate_01.",
+          "Dùng W và Channel Box đưa cube về Translate (0, 0.5, 0) để đáy nằm trên lưới.",
+          "Nhấn F để frame object, xoay một vòng bằng Alt + chuột trái, thử Space phóng to rồi thu nhỏ.",
+          "Lưu bằng File > Save Scene As, định dạng .mb, tên bai01_tenban.mb trong thư mục dự án."
+        ],
+        "deliverable": "File .mb có đúng một object tên prop_crate_01, Translate Y = 0.5, đã lưu trong thư mục dự án."
+      },
+      "rubric": [
+        {
+          "criterion": "Tạo object đúng đường dẫn menu",
+          "weight": 25,
+          "description": "Đạt khi cube tạo từ Create > Polygon Primitives > Cube và còn đúng hình khối."
+        },
+        {
+          "criterion": "Đặt tên và vị trí",
+          "weight": 25,
+          "description": "Đạt khi object đúng tên prop_crate_01, Translate Y = 0.5, đáy chạm lưới."
+        },
+        {
+          "criterion": "Điều hướng viewport",
+          "weight": 25,
+          "description": "Đạt khi xoay, tịnh tiến, thu phóng, frame object mà không lạc camera."
+        },
+        {
+          "criterion": "Lưu file đúng chuẩn",
+          "weight": 25,
+          "description": "Đạt khi file .mb ở thư mục dự án, mở lại vẫn đúng object và tên."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Viewport",
+          "vi": "Vùng nhìn 3D"
+        },
+        {
+          "en": "Shelf",
+          "vi": "Kệ công cụ"
+        },
+        {
+          "en": "Channel Box",
+          "vi": "Hộp kênh thuộc tính"
+        },
+        {
+          "en": "Attribute Editor",
+          "vi": "Trình soạn thảo thuộc tính"
+        },
+        {
+          "en": "Outliner",
+          "vi": "Cây phân cấp scene"
+        },
+        {
+          "en": "Time Slider",
+          "vi": "Thanh thời gian"
+        }
+      ]
+    },
+    "02-quan-ly-scene": {
+      "slug": "02-quan-ly-scene",
+      "title": "Quản lý scene: Outliner, đặt tên, group, layer",
+      "level": "beginner",
+      "order": 2,
+      "duration": 40,
+      "summary": "Dọn scene ngay từ đầu bằng quy tắc đặt tên, group có kiểm soát và display layer.",
+      "objectives": [
+        "Đọc và thao tác được trong Outliner.",
+        "Đặt tên object theo quy ước thống nhất.",
+        "Group object và quản lý bằng display layer.",
+        "Freeze transform, center pivot và xóa history đúng lúc."
+      ],
+      "sections": [
+        {
+          "heading": "Vì sao scene cần ngăn nắp",
+          "body": "<p>Một scene bừa sẽ làm bạn mất thời gian tìm object, dễ trùng tên và khó bàn giao. Maya tự thêm hậu tố khi tên bị trùng, ví dụ pCube1, pCube2, nên đừng để mặc định. Quy ước đơn giản: <code>loại_môtả_số</code>, viết thường, không dấu, không khoảng trắng. Ví dụ <code>prop_crate_01</code>, <code>env_wall_02</code>, <code>chr_head_01</code>.</p><p>Ba tiền tố nên dùng ngay từ bài đầu: <strong>prop</strong> cho đạo cụ, <strong>env</strong> cho môi trường, <strong>chr</strong> cho nhân vật. Group thì thêm <strong>grp_</strong>, layer thêm <strong>lyr_</strong>. Tên nhất quán giúp việc chọn bằng script hoặc reference về sau dễ hơn rất nhiều.</p>"
+        },
+        {
+          "heading": "Outliner và thao tác phân cấp",
+          "body": "<p>Mở <code>Windows &gt; Outliner</code>. Đây là cây phân cấp của scene, hiển thị cả group và shape. Double-click tên để đổi tên, nhấn Enter để xác nhận. Kéo chuột giữa một object lên object khác trong Outliner để parent; object con sẽ di chuyển theo cha.</p><p>Muốn bỏ parent, chọn object con rồi nhấn <code>Shift+P</code>. Muốn parent nhanh trong viewport, chọn con trước, chọn cha sau, nhấn <code>P</code>. Trong Outliner, bật <code>Display &gt; Shapes</code> nếu cần thấy cả node hình học bên dưới transform. Giữ chuột phải lên object để mở menu ẩn hiện, chọn Rename, Delete hay Select Hierarchy.</p>"
+        },
+        {
+          "heading": "Group và display layer",
+          "body": "<p>Chọn các object cần gom, nhấn <code>Ctrl+G</code> để tạo group. Maya đặt tên mặc định group1; đổi ngay thành <code>grp_props</code>. Group là một transform cha, có thể move, rotate, scale cả cụm. Đừng lạm dụng group lồng nhiều tầng — hai đến ba tầng là đủ cho một prop.</p><p>Display layer nằm trong <strong>Layer Editor</strong> ở tab dưới Channel Box. Chọn object, bấm nút <strong>Create a new layer and assign selected objects</strong>, đổi tên layer thành <code>lyr_props</code>. Layer cho phép ẩn cả cụm bằng biểu tượng con mắt, hoặc chuyển sang Template/Reference để không vô tình chọn. Đây là cách gọn nhất để tách prop, set, light khi làm việc.</p>"
+        },
+        {
+          "heading": "Freeze, center pivot và dọn history",
+          "body": "<p><code>Modify &gt; Freeze Transformations</code> đưa Translate về 0, Rotate về 0, Scale về 1 mà không đổi hình dạng. Làm việc này sau khi đã đặt object đúng vị trí, trước khi bind skin hoặc export. <code>Modify &gt; Center Pivot</code> đưa pivot về tâm bounding box — hữu ích khi pivot bị lệch sau khi scale.</p><p><code>Edit &gt; Delete by Type &gt; History</code> xóa construction history. Đổi lại, bạn mất khả năng chỉnh tham số primitive gốc, nên chỉ xóa khi mô hình đã chốt. Với prop đơn giản, xóa history giúp file nhẹ và tránh lỗi khi mở bằng máy khác. Cuối cùng, lưu bằng Ctrl+S và kiểm tra Outliner không còn object rác.</p><p>Đừng đặt tên theo cảm xúc như final_final; hãy dùng số phiên bản. Maya phân biệt chữ hoa chữ thường, nên prop_Crate và prop_crate là hai tên khác nhau. Một mẹo kiểm tra nhanh: mở Outliner, gõ tên vào ô tìm kiếm để lọc; nếu object quan trọng không tìm thấy, rất có thể nó đang nằm trong một group bị thu gọn hoặc đã bị đổi tên ngoài ý muốn.</p><p>Khi kéo parent trong Outliner, đường kẻ ngang cho biết object sẽ thành con của ai; thả sai chỗ thì nhấn <code>Ctrl+Z</code>.</p><p>Layer không thay thế group: group quyết định phân cấp, layer chỉ quyết định hiển thị và chọn. Group lồng quá sâu cũng khó chọn.</p><p>Với scene nhiều object, hãy dùng Outliner ở chế độ hiển thị theo loại (<code>Display &gt; Type</code>) để nhìn nhanh mesh, light, camera. Đặt tên group theo chức năng thay vì theo vật liệu: grp_lighting dễ hiểu hơn grp_yellow.</p><p>Tên layer nên viết thường, không dấu và có tiền tố lyr_.</p><p>Tên file cũng nên có số bài.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Dọn dẹp cụm prop bốn món",
+        "brief": "Tạo bốn object, đặt tên chuẩn, gom group, gán layer và làm sạch transform.",
+        "steps": [
+          "Tạo ba cube và một cylinder từ Create > Polygon Primitives.",
+          "Đổi tên lần lượt prop_crate_01, prop_crate_02, prop_crate_03, prop_barrel_01.",
+          "Chọn cả bốn, nhấn Ctrl+G, đổi tên group thành grp_props.",
+          "Tạo display layer lyr_props và gán group grp_props vào layer này.",
+          "Chọn từng object, chạy Modify > Freeze Transformations và Edit > Delete by Type > History.",
+          "Lưu file bai02_tenban.mb và kiểm tra lại Outliner."
+        ],
+        "deliverable": "Scene có grp_props chứa đúng bốn object đã đặt tên, layer lyr_props chứa group, mọi transform đã freeze và history đã xóa."
+      },
+      "rubric": [
+        {
+          "criterion": "Quy tắc đặt tên",
+          "weight": 25,
+          "description": "Đạt khi cả bốn object đúng tên, đúng tiền tố, không dấu và không khoảng trắng."
+        },
+        {
+          "criterion": "Phân cấp group",
+          "weight": 25,
+          "description": "Đạt khi grp_props chứa đủ bốn object và không có object nào nằm ngoài group."
+        },
+        {
+          "criterion": "Quản lý layer",
+          "weight": 25,
+          "description": "Đạt khi lyr_props chứa grp_props và bật tắt visibility hoạt động đúng."
+        },
+        {
+          "criterion": "Làm sạch transform",
+          "weight": 25,
+          "description": "Đạt khi Translate/Rotate bằng 0, Scale bằng 1 và history đã được xóa."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Outliner",
+          "vi": "Cây phân cấp scene"
+        },
+        {
+          "en": "Group",
+          "vi": "Nhóm object"
+        },
+        {
+          "en": "Display Layer",
+          "vi": "Lớp hiển thị"
+        },
+        {
+          "en": "Parent",
+          "vi": "Gắn object con vào cha"
+        },
+        {
+          "en": "Freeze Transformations",
+          "vi": "Đóng băng biến đổi"
+        },
+        {
+          "en": "History",
+          "vi": "Lịch sử dựng hình"
+        }
+      ]
+    },
+    "03-transform": {
+      "slug": "03-transform",
+      "title": "Transform: Move, Rotate, Scale & pivot",
+      "level": "beginner",
+      "order": 3,
+      "duration": 45,
+      "summary": "Điều khiển object bằng W, E, R và Channel Box, chỉnh pivot đúng chỗ, dùng snap đặt vị trí chính xác.",
+      "objectives": [
+        "Dùng thành thạo Move, Rotate, Scale trên từng trục.",
+        "Nhập transform chính xác bằng Channel Box.",
+        "Chỉnh pivot về đúng điểm cần xoay.",
+        "Dùng snap grid, curve, point khi di chuyển."
+      ],
+      "sections": [
+        {
+          "heading": "Ba công cụ transform",
+          "body": "<p><code>W</code> là Move, <code>E</code> là Rotate, <code>R</code> là Scale, <code>Q</code> quay về Select. Khi một công cụ đang bật, kéo mũi tên hoặc vòng tròn tương ứng để thao tác trên một trục; kéo ô vuông ở giữa để di chuyển tự do trên mặt phẳng màn hình. Nhấn giữ <code>Shift</code> khi kéo để giữ object thẳng hàng theo trục còn lại.</p><p>Với Rotate, vòng ngoài cùng xoay quanh trục nhìn của camera. Với Scale, kéo ô giữa sẽ scale đều cả ba trục. Nếu muốn scale theo một trục, kéo tay cầm của trục đó. Thao tác sai thì nhấn <code>Ctrl+Z</code> ngay, đừng cố sửa bằng mắt.</p>"
+        },
+        {
+          "heading": "Nhập số trong Channel Box",
+          "body": "<p>Channel Box là nơi làm việc chính xác nhất. Chọn object, nhập giá trị vào Translate X, Y, Z; Rotate X, Y, Z; Scale X, Y, Z rồi nhấn Enter. Dùng <code>Tab</code> để nhảy giữa các ô. Giá trị Translate là tương đối so với object cha, vì vậy khi parent, con số có thể đổi dù object không nhúc nhích.</p><p>Muốn đưa object về trạng thái ban đầu, dùng <code>Modify &gt; Reset Transformations</code>. Muốn đóng băng vị trí hiện tại thành gốc tọa độ, dùng <code>Modify &gt; Freeze Transformations</code>. Với người mới, hãy tập nhập số thay vì kéo chuột: vị trí sẽ lặp lại được và dễ kiểm tra hơn.</p>"
+        },
+        {
+          "heading": "Pivot — điểm xoay",
+          "body": "<p>Pivot là điểm mà object xoay và scale quanh đó. Mặc định pivot nằm ở tâm hình. Nhấn <code>D</code> hoặc <code>Insert</code> để vào chế độ chỉnh pivot, kéo pivot đến vị trí mong muốn, nhấn lại <code>D</code> để thoát. Ví dụ: đặt pivot ở cạnh dưới của một cube để xoay nó như cánh cửa.</p><p><code>Modify &gt; Center Pivot</code> đưa pivot về giữa bounding box. Sau khi chỉnh pivot, nếu chạy Freeze Transformations, object vẫn giữ hình dạng nhưng pivot có thể không còn ở chỗ bạn nghĩ — hãy kiểm tra lại bằng cách xoay thử. Với prop cần bản lề, chỉnh pivot trước, xoay thử, rồi mới freeze.</p>"
+        },
+        {
+          "heading": "Snap và Tool Settings",
+          "body": "<p>Giữ <code>X</code> khi kéo để snap vào lưới, giữ <code>C</code> để snap vào đường cong, giữ <code>V</code> để snap vào điểm đỉnh. Thả phím trước khi thả chuột. Đây là cách nối các object khít nhau mà không cần nhập số.</p><p>Double-click biểu tượng Move trên Tool Box để mở <strong>Tool Settings</strong>. Tại đây bạn bật/tắt snap, chỉnh bước nhảy (Step Snap) và chọn hệ trục. Với Rotate, Tool Settings cho phép đặt bước xoay cố định, rất tiện khi dựng module lặp lại. Đóng bảng sau khi chỉnh để viewport rộng hơn.</p><p>Nếu object bị chọn nhầm, nhấn <code>Q</code> rồi click ra vùng trống để bỏ chọn. Khi kéo trục, bạn đang thao tác trong không gian của công cụ: mặc định Move dùng trục thế giới, còn Rotate và Scale dùng trục của object. Đổi trong Tool Settings nếu cần di chuyển theo hướng của cha.</p><p>Thứ tự xoay (Rotate Order) nằm ngay dưới Rotate trong Channel Box; đổi thứ tự này sẽ làm object xoay khác đi dù ba góc giữ nguyên, nên chỉ đổi khi thật cần.</p><p>Pivot cũng là gốc để scale: nếu scale một cánh cửa có pivot ở bản lề, cửa sẽ phình ra từ bản lề thay vì từ tâm. Pivot không phải thuộc tính hình học, nó thuộc transform của object.</p><p>Ba phím <code>X</code>, <code>C</code>, <code>V</code> chỉ có tác dụng khi công cụ Move đang bật. Snap chỉ hoạt động khi bạn đang kéo chuột, không áp dụng cho giá trị nhập trong Channel Box; với object cần khít tuyệt đối, nhập số vẫn là cách chắc chắn nhất.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Ba bậc thang và cánh cửa",
+        "brief": "Đặt object bằng số chính xác, chỉnh pivot bản lề và freeze toàn bộ.",
+        "steps": [
+          "Tạo ba cube, đổi tên step_01, step_02, step_03.",
+          "Nhập Translate lần lượt (0, 0.5, 0), (2, 0.5, 0), (4, 0.5, 0) trong Channel Box.",
+          "Tạo cube thứ tư, scale thành (0.1, 2, 1), đổi tên prop_door_01 và đặt cạnh bậc thang.",
+          "Nhấn D, kéo pivot prop_door_01 về cạnh trái phía dưới, nhấn D lần nữa để thoát.",
+          "Nhập Rotate Y = 45 cho cửa và kiểm tra cửa xoay quanh bản lề.",
+          "Chọn cả bốn object, chạy Modify > Freeze Transformations rồi lưu bai03_tenban.mb."
+        ],
+        "deliverable": "Scene có bốn object đúng tên, ba bậc thang đúng tọa độ, cửa xoay 45 độ quanh pivot ở cạnh trái và mọi transform đã freeze."
+      },
+      "rubric": [
+        {
+          "criterion": "Vị trí chính xác",
+          "weight": 25,
+          "description": "Đạt khi ba cube step đúng tọa độ, sai số không quá 0.01."
+        },
+        {
+          "criterion": "Pivot bản lề",
+          "weight": 30,
+          "description": "Đạt khi prop_door_01 xoay quanh cạnh trái dưới, không bị lệch tâm."
+        },
+        {
+          "criterion": "Dùng Channel Box",
+          "weight": 20,
+          "description": "Đạt khi các giá trị transform được nhập bằng số, không phải kéo chuột ước lượng."
+        },
+        {
+          "criterion": "Freeze đúng cách",
+          "weight": 25,
+          "description": "Đạt khi sau freeze Translate/Rotate bằng 0, Scale bằng 1 và hình dạng không đổi."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Transform",
+          "vi": "Biến đổi vị trí, xoay, tỉ lệ"
+        },
+        {
+          "en": "Pivot",
+          "vi": "Điểm xoay"
+        },
+        {
+          "en": "Channel Box",
+          "vi": "Hộp kênh thuộc tính"
+        },
+        {
+          "en": "Snapping",
+          "vi": "Bắt dính"
+        },
+        {
+          "en": "Freeze Transformations",
+          "vi": "Đóng băng biến đổi"
+        }
+      ]
+    },
+    "04-modeling-polygon": {
+      "slug": "04-modeling-polygon",
+      "title": "Modeling polygon cơ bản: Extrude, Bevel, Multi-Cut",
+      "level": "beginner",
+      "order": 4,
+      "duration": 60,
+      "summary": "Dựng crate từ cube bằng Extrude, Bevel, edge loop, Multi-Cut, kèm cách dọn mesh sạch.",
+      "objectives": [
+        "Chọn và thao tác thành phần vertex, edge, face.",
+        "Extrude face để tạo khối mới.",
+        "Bevel cạnh và thêm edge loop giữ hình.",
+        "Dùng Multi-Cut, kiểm tra mesh trước khi chốt."
+      ],
+      "sections": [
+        {
+          "heading": "Chọn thành phần trên mesh",
+          "body": "<p>Object polygon được cấu tạo từ <strong>điểm đỉnh (vertex)</strong>, <strong>cạnh (edge)</strong> và <strong>mặt (face)</strong>. Giữ chuột phải lên object để mở marking menu, chọn Vertex, Edge hoặc Face. Chuyển về Object Mode bằng cách chọn Object trong cùng menu đó. Mỗi lần chỉ nên thao tác trên một loại thành phần để tránh chọn nhầm.</p><p>Ưu tiên mặt bốn cạnh (quad) vì dễ subdivide và biến dạng đẹp. Tam giác và n-gon chỉ nên xuất hiện ở nơi khuất hoặc trên mesh tĩnh. Khi chọn face, nhấn giữ Shift để cộng thêm vào vùng chọn; giữ Ctrl để bỏ chọn. Nhấn <code>F</code> để frame vùng đang chọn.</p>"
+        },
+        {
+          "heading": "Extrude để tạo hình",
+          "body": "<p>Chọn một hoặc nhiều face, nhấn <code>Ctrl+E</code> (hoặc <code>Edit Mesh &gt; Extrude</code>). Extrude tạo thêm hình học và cho bạn kéo face mới ra ngoài. Trong lúc thao tác, kéo mũi tên màu để giới hạn theo trục, tránh bị lệch.</p><p>Mở <strong>Extrude Options</strong> bằng cách bấm ô vuông cạnh lệnh để chỉnh Offset, Thickness và Keep Faces Together. Với crate, extrude các mặt bên ra một đoạn ngắn để tạo viền, sau đó bevel cạnh vừa tạo. Luôn kiểm tra mặt bị lật bằng <code>Mesh Display &gt; Reverse</code> nếu thấy đen bất thường.</p>"
+        },
+        {
+          "heading": "Bevel và edge loop",
+          "body": "<p>Bevel bo tròn cạnh, giúp bắt sáng đẹp hơn và tránh cạnh sắc giả. Chọn cạnh, nhấn <code>Ctrl+B</code> (hoặc <code>Edit Mesh &gt; Bevel</code>). Trong Bevel Options, tăng <strong>Segments</strong> lên 2 hoặc 3 để có nhiều đường bo; <strong>Fraction</strong> càng nhỏ thì bo càng mảnh. Đừng bevel quá tay trên mọi cạnh — chỉ những cạnh cần bắt sáng.</p><p><strong>Edge loop</strong> là chuỗi cạnh chạy quanh mesh. Thêm loop bằng <code>Mesh Tools &gt; Insert Edge Loop</code>, click vào cạnh để chèn. Loop giúp giữ hình dạng khi bật smooth preview bằng phím <code>3</code>; nhấn <code>1</code> để quay lại hiển thị thô. Với crate, thêm một loop gần mỗi mặt để các góc không bị bóp méo.</p>"
+        },
+        {
+          "heading": "Multi-Cut và dọn mesh",
+          "body": "<p><strong>Multi-Cut</strong> cho phép cắt thêm cạnh ở bất kỳ đâu: mở <code>Tools &gt; Modeling &gt; Multi-Cut</code>, click lên cạnh hoặc face để tạo đường cắt, kéo điểm vừa tạo nếu cần. Đây là công cụ nhanh nhất để thêm chi tiết mà không phải extrude cả vùng lớn.</p><p>Trước khi chốt, kiểm tra ba thứ: mặt bị lật, vertex trùng và n-gon. Dùng <code>Mesh &gt; Cleanup</code> để dò lỗi, <code>Edit Mesh &gt; Merge &gt; Merge to Center</code> để gộp vertex trùng, và <code>Edit &gt; Delete by Type &gt; History</code> để xóa lịch sử. Lưu file với tên <code>bai04_tenban.mb</code>.</p><p>Nếu chọn nhầm thành phần, nhấn <code>Q</code> để về Select rồi click ra ngoài. Muốn chọn toàn bộ mesh nhanh, chuyển về Object Mode và click lên object; đừng đổi mode khi đang gõ số trong Channel Box.</p><p>Extrude nhiều face cùng lúc sẽ tạo một khối liền nếu Keep Faces Together được bật; tắt tùy chọn này khi muốn mỗi face tách thành một phần riêng. Với crate, extrude hai mặt bên trước rồi mới bo cạnh để tránh phải sửa lại.</p><p>Bevel trên cạnh đã có loop sẽ khó kiểm soát hơn; hãy bevel trước, thêm loop sau, và luôn nhìn kết quả ở phím <code>3</code> trước khi tiếp tục.</p><p>Nếu mặt bị lật, chọn mặt đó và chạy <code>Mesh Display &gt; Reverse</code>; nếu toàn bộ mesh tối, kiểm tra pháp tuyến trước khi bevel tiếp. Một mesh sạch không có vertex nằm ngoài hình và không có cạnh thừa bên trong. Đặt tên mesh và material trước khi xóa history để không mất dấu.</p><p>Đặt tên object theo quy ước của bài để dễ tìm lại.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Crate có bevel và edge loop",
+        "brief": "Dựng crate từ cube với cạnh bo, loop giữ hình và mesh sạch.",
+        "steps": [
+          "Tạo cube, đổi tên prop_crate_01, chỉnh kích thước 2 x 1.5 x 2 bằng Channel Box.",
+          "Vào Face mode, chọn hai mặt bên và extrude nhẹ để tạo viền.",
+          "Chọn các cạnh dọc, nhấn Ctrl+B, đặt Segments = 2 và Fraction khoảng 0.02.",
+          "Thêm một edge loop quanh thân bằng Mesh Tools > Insert Edge Loop.",
+          "Bật smooth preview bằng phím 3, kiểm tra không có góc bị bóp méo rồi quay lại phím 1.",
+          "Chạy Mesh > Cleanup, xóa history và lưu bai04_tenban.mb."
+        ],
+        "deliverable": "Một mesh tên prop_crate_01 có bevel 2 segments, ít nhất một edge loop quanh thân, không còn vertex trùng và đã xóa history."
+      },
+      "rubric": [
+        {
+          "criterion": "Thao tác thành phần",
+          "weight": 20,
+          "description": "Đạt khi chọn đúng face, edge, vertex và không thao tác nhầm sang object khác."
+        },
+        {
+          "criterion": "Extrude và bevel",
+          "weight": 25,
+          "description": "Đạt khi có phần extrude rõ ràng và bevel 2 segments đều trên các cạnh đã chọn."
+        },
+        {
+          "criterion": "Edge loop giữ hình",
+          "weight": 20,
+          "description": "Đạt khi loop chạy liên tục quanh thân và smooth preview không bị méo góc."
+        },
+        {
+          "criterion": "Mesh sạch",
+          "weight": 20,
+          "description": "Đạt khi Mesh Cleanup không báo lỗi nghiêm trọng, không có vertex trùng."
+        },
+        {
+          "criterion": "Đặt tên và lưu file",
+          "weight": 15,
+          "description": "Đạt khi object đúng tên prop_crate_01 và file lưu đúng thư mục."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Polygon",
+          "vi": "Đa giác"
+        },
+        {
+          "en": "Face",
+          "vi": "Mặt"
+        },
+        {
+          "en": "Extrude",
+          "vi": "Đùn mặt"
+        },
+        {
+          "en": "Bevel",
+          "vi": "Vát cạnh"
+        },
+        {
+          "en": "Edge Loop",
+          "vi": "Vòng cạnh"
+        },
+        {
+          "en": "Multi-Cut",
+          "vi": "Cắt thêm cạnh"
+        }
+      ]
+    },
+    "05-uv-vat-lieu": {
+      "slug": "05-uv-vat-lieu",
+      "title": "UV & vật liệu cơ bản với Hypershade",
+      "level": "beginner",
+      "order": 5,
+      "duration": 60,
+      "summary": "Trải UV cho crate, kiểm tra bằng checker và gán vật liệu aiStandardSurface trong Hypershade.",
+      "objectives": [
+        "Hiểu UV là gì và vì sao texture cần UV.",
+        "Trải và sắp xếp UV bằng UV Editor.",
+        "Tạo, đặt tên và gán vật liệu trong Hypershade.",
+        "Kiểm tra texture bằng checker trước khi render."
+      ],
+      "sections": [
+        {
+          "heading": "UV là gì và vì sao cần",
+          "body": "<p><strong>UV</strong> là tọa độ 2D ánh xạ từ bề mặt 3D sang ảnh texture. Mỗi vertex trên mesh có một điểm UV tương ứng; tập hợp các điểm đó tạo thành <strong>UV shell</strong>. Nếu UV chồng lên nhau, hai vùng khác nhau sẽ nhận cùng một phần texture và gây lỗi nhìn thấy ngay khi render.</p><p>Với crate, mỗi mặt có thể là một shell riêng hoặc gộp chung nếu dùng texture đối xứng. Nguyên tắc cho người mới: shell không chồng, không xoay lộn xộn, và kích thước phản ánh đúng tỉ lệ thật của bề mặt. Làm UV sạch ngay từ đầu sẽ tiết kiệm rất nhiều thời gian khi thêm chi tiết.</p>"
+        },
+        {
+          "heading": "Trải UV trong UV Editor",
+          "body": "<p>Chọn mesh, mở <code>UV &gt; UV Editor</code>. Vào Face mode, chọn toàn bộ face rồi chạy <code>UV &gt; Automatic Mapping</code> để Maya chiếu UV theo nhiều hướng. Với crate, cách này thường đủ dùng. Sau đó chọn các shell và chạy <code>UV &gt; Unfold</code> để trải phẳng, rồi <code>UV &gt; Layout</code> để xếp gọn trong khoảng 0–1.</p><p>Trong UV Editor, dùng <code>W</code>, <code>E</code>, <code>R</code> để di chuyển, xoay, scale shell. Bật <strong>UV Toolkit</strong> ở panel bên phải để chỉnh nhanh. Kiểm tra shell có bị lật bằng cách nhìn màu mặt trong UV Editor. Cuối cùng, chọn tất cả shell và scale lại nếu cần để tận dụng tối đa không gian texture.</p>"
+        },
+        {
+          "heading": "Tạo và gán vật liệu trong Hypershade",
+          "body": "<p>Mở <code>Windows &gt; Rendering Editors &gt; Hypershade</code>. Trong tab Create, chọn <strong>Arnold &gt; aiStandardSurface</strong>. Đổi tên node thành <code>mat_crate_01</code> ngay trong Attribute Editor. Các thuộc tính chính: <strong>Base Color</strong> cho màu nền, <strong>Metalness</strong> cho kim loại, <strong>Specular Roughness</strong> cho độ nhám bóng.</p><p>Gán vật liệu bằng cách chọn object, giữ chuột phải và chọn <code>Assign Existing Material &gt; mat_crate_01</code>. Hoặc kéo thả material từ Hypershade vào object trong viewport. Một material chỉ nên dùng cho một nhóm bề mặt có cùng tính chất; đừng tạo material mới cho từng object nếu chúng giống nhau.</p>"
+        },
+        {
+          "heading": "Kiểm tra bằng checker",
+          "body": "<p>Trước khi đưa texture thật vào, gán <strong>Checker</strong> để nhìn méo UV. Trong Hypershade, tạo <code>2D Textures &gt; Checker</code>, kéo node này vào ô Base Color của material. Các ô vuông phải đều nhau trên mọi mặt; chỗ bị kéo giãn là chỗ UV chưa đều.</p><p>Nếu checker quá nhỏ hoặc quá lớn, chỉnh Repeat UV trên node place2dTexture. Kiểm tra cả mặt khuất bằng cách xoay camera. Khi đã hài lòng, thay checker bằng texture thật hoặc giữ lại để test về sau. Lưu scene và chụp lại một ảnh viewport để đối chiếu.</p><p>UV không ảnh hưởng hình dáng 3D, chỉ ảnh hưởng cách texture phủ lên bề mặt. Texture càng lớn thì lỗi UV chồng càng dễ thấy, vì vậy hãy kiểm tra ở độ phân giải thật thay vì chỉ nhìn checker nhỏ trong viewport.</p><p>Chừa khoảng trống (padding) giữa các shell để tránh viền texture bị lem khi lọc; với crate, khoảng 4 đến 8 pixel ở texture 1K là đủ. Nếu shell nào bị méo, chọn riêng shell đó và Unfold lại thay vì trải lại toàn bộ. Nên lưu scene trước khi trải UV để có thể quay lại nếu hỏng.</p><p>Đặt tên material theo bề mặt, ví dụ mat_wood, mat_metal, thay vì mat_01; material dùng chung giúp đổi màu toàn bộ prop một lần. aiStandardSurface là material mặc định khi render bằng Arnold.</p><p>Checker chỉ kiểm tra hướng và tỉ lệ, không kiểm tra màu; sau khi thay texture thật, xem lại trong RenderView vì ánh sáng có thể làm màu sai khác so với viewport. Tên file ảnh nên trùng tên scene để dễ tra cứu.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Trải UV và gán vật liệu cho crate",
+        "brief": "Tạo UV không chồng, gán material có checker và kiểm tra bằng mắt.",
+        "steps": [
+          "Mở file crate của bài 04 hoặc tạo lại cube tên prop_crate_01.",
+          "Chọn toàn bộ face, chạy UV > Automatic Mapping, sau đó UV > Unfold.",
+          "Mở UV Editor, kiểm tra không có shell chồng lên nhau.",
+          "Chạy UV > Layout để xếp các shell gọn trong khoảng 0–1.",
+          "Tạo aiStandardSurface trong Hypershade, đổi tên mat_crate_01 và gán cho crate.",
+          "Gán checker vào Base Color, kiểm tra ô vuông đều trên cả sáu mặt rồi lưu bai05_tenban.mb."
+        ],
+        "deliverable": "Crate có UV không chồng, material mat_crate_01 dùng aiStandardSurface và checker hiển thị đều trên mọi mặt."
+      },
+      "rubric": [
+        {
+          "criterion": "UV không chồng",
+          "weight": 30,
+          "description": "Đạt khi không có hai shell nào phủ lên nhau trong UV Editor."
+        },
+        {
+          "criterion": "Trải và sắp xếp",
+          "weight": 25,
+          "description": "Đạt khi các shell phẳng, ít méo và nằm gọn trong khoảng 0–1."
+        },
+        {
+          "criterion": "Vật liệu đúng",
+          "weight": 25,
+          "description": "Đạt khi material tên mat_crate_01 là aiStandardSurface và được gán đúng object."
+        },
+        {
+          "criterion": "Kiểm tra checker",
+          "weight": 20,
+          "description": "Đạt khi ô checker đều trên sáu mặt, không có mặt nào bị kéo giãn rõ rệt."
+        }
+      ],
+      "terms": [
+        {
+          "en": "UV",
+          "vi": "Tọa độ bề mặt 2D"
+        },
+        {
+          "en": "UV Editor",
+          "vi": "Trình soạn thảo UV"
+        },
+        {
+          "en": "Unfold",
+          "vi": "Trải phẳng UV"
+        },
+        {
+          "en": "Layout",
+          "vi": "Sắp xếp UV"
+        },
+        {
+          "en": "Texel Density",
+          "vi": "Mật độ texel"
+        },
+        {
+          "en": "Shader",
+          "vi": "Bộ vật liệu"
+        }
+      ]
+    },
+    "06-anh-sang-render": {
+      "slug": "06-anh-sang-render",
+      "title": "Ánh sáng 3 điểm & render Arnold",
+      "level": "beginner",
+      "order": 6,
+      "duration": 60,
+      "summary": "Bật Arnold, dựng đèn key, fill, rim và render một khung hình PNG 1920x1080.",
+      "objectives": [
+        "Cấu hình Render Settings với Arnold Renderer.",
+        "Dựng và đặt tên ba đèn key, fill, rim.",
+        "Đặt camera và bật resolution gate.",
+        "Render, lưu ảnh, kiểm tra trong RenderView."
+      ],
+      "sections": [
+        {
+          "heading": "Bật Arnold và cấu hình render",
+          "body": "<p>Mở <code>Windows &gt; Rendering Editors &gt; Render Settings</code>. Ở mục <strong>Render Using</strong>, chọn <strong>Arnold Renderer</strong>. Tab Common đặt Image Size 1920 x 1080 và Image Format PNG. Với bản test, hạ Camera (AA) samples trong tab Arnold Renderer xuống 3 để render nhanh; bản final tăng lên 5 hoặc hơn.</p><p>Kiểm tra <strong>Color Management</strong> đang dùng ACES nếu dự án yêu cầu. Với bài học, mặc định là đủ. Nhớ lưu scene trước khi render; Arnold render khá nặng, máy yếu nên đóng các ứng dụng khác và tắt smooth preview khi không cần.</p>"
+        },
+        {
+          "heading": "Đèn 3 điểm",
+          "body": "<p>Ba đèn cơ bản: <strong>key light</strong> chiếu chính từ một bên, <strong>fill light</strong> làm mềm vùng tối đối diện, <strong>rim light</strong> đặt phía sau để tách object khỏi nền. Tạo đèn bằng <code>Create &gt; Lights &gt; Arnold &gt; Area Light</code>. Đặt tên ngay: light_key, light_fill, light_rim.</p><p>Key mạnh nhất, fill yếu hơn khoảng một phần ba, rim thường mạnh và hẹp. Trong Attribute Editor của aiAreaLight, chỉnh <strong>Intensity</strong>, <strong>Exposure</strong> và bật <strong>Use Color Temperature</strong> nếu muốn ánh sáng ấm hoặc lạnh. Di chuyển đèn bằng W, xoay hướng bằng E. Đừng đặt fill đối xứng hoàn toàn với key — ánh sáng sẽ phẳng.</p>"
+        },
+        {
+          "heading": "Camera và bố cục",
+          "body": "<p>Tạo camera bằng <code>Create &gt; Cameras &gt; Camera</code>. Chọn camera, dùng Alt + chuột để căn góc nhìn, sau đó khóa camera bằng cách bấm biểu tượng ổ khóa trong Attribute Editor nếu cần. Trong viewport, bật <code>View &gt; Camera Settings &gt; Resolution Gate</code> để thấy đúng khung hình 16:9.</p><p>Đặt crate ở một phần ba khung, không để giữa hoàn toàn. Kiểm tra khoảng trống phía trên và dưới. Nếu render ra bị cắt, chỉnh <strong>Film Fit</strong> trong camera hoặc tăng tiêu cự. Lưu góc máy trước khi chỉnh đèn để tránh phải căn lại.</p>"
+        },
+        {
+          "heading": "Render và lưu ảnh",
+          "body": "<p>Nhấn <code>F12</code> hoặc chọn <code>Render &gt; Render Current Frame</code>. Cửa sổ <strong>RenderView</strong> mở ra và hiển thị tiến trình. Nếu ảnh quá tối, tăng Intensity của key trước, đừng tăng cả ba đèn. Nếu ảnh bị nhiễu hạt, tăng Camera (AA) samples.</p><p>Lưu ảnh từ RenderView bằng <code>File &gt; Save Image</code>, chọn PNG và đặt tên <code>bai06_render.png</code>. Giữ lại file scene để lần sau chỉnh đèn. So sánh ảnh render với viewport: nếu màu lệch nhiều, kiểm tra lại Color Management và màu material.</p><p>Nếu Render Settings không có Arnold Renderer, mở <code>Windows &gt; Settings/Preferences &gt; Plug-in Manager</code> và bật mtoa.mll. Đây là lỗi thường gặp khi cài Maya mà bỏ qua bước chọn Arnold. Render test ở 960 x 540 trước, chỉ tăng độ phân giải khi bố cục đã ổn.</p><p>Kích thước Area Light ảnh hưởng độ mềm của bóng: đèn lớn cho bóng mềm, đèn nhỏ cho bóng gắt; với crate, key dùng đèn lớn hơn fill. Kiểm tra bóng đổ trên sàn để biết đèn đã đúng hướng chưa. Đèn Arnold có thể dùng chung với đèn Maya native, nhưng nên chọn một loại để dễ quản lý.</p><p>Đặt camera thấp hơn tầm mắt một chút để crate trông có khối; nếu góc nhìn quá cao, bề mặt trên bị lộ nhiều và mất cảm giác cân đối. Dùng camera riêng thay vì camera mặc định của viewport để render ổn định.</p><p>Ảnh đen hoàn toàn thường do quên bật đèn, camera bị khóa sai hoặc render nhầm camera; ảnh cháy trắng thường do Intensity quá cao hoặc Exposure cộng dồn. Sửa một thông số mỗi lần để biết nguyên nhân. Đặt tên ảnh theo bài và phiên bản, ví dụ bai06_render_v01.png.</p><p>Tắt các cửa sổ render cũ để tránh nhầm ảnh khi lưu.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Chiếu sáng và render crate",
+        "brief": "Dựng ba đèn có tên, đặt camera và xuất một ảnh PNG đúng độ phân giải.",
+        "steps": [
+          "Mở scene crate từ bài 05, mở Render Settings và chọn Arnold Renderer.",
+          "Tạo ba Area Light, đổi tên light_key, light_fill, light_rim.",
+          "Đặt key chếch 45 độ một bên, fill đối diện với cường độ thấp hơn, rim phía sau.",
+          "Tạo camera, bật Resolution Gate và căn crate theo bố cục một phần ba.",
+          "Đặt Image Size 1920 x 1080, Camera (AA) = 3 và nhấn F12.",
+          "Lưu ảnh PNG tên bai06_render.png, sau đó tăng samples lên 5 và render lại nếu còn thời gian."
+        ],
+        "deliverable": "Một ảnh PNG 1920x1080 render bằng Arnold, có đủ ba đèn được đặt tên và scene lưu kèm camera."
+      },
+      "rubric": [
+        {
+          "criterion": "Cấu hình Arnold",
+          "weight": 20,
+          "description": "Đạt khi Render Using là Arnold Renderer và ảnh ra đúng 1920x1080."
+        },
+        {
+          "criterion": "Bố trí ba đèn",
+          "weight": 30,
+          "description": "Đạt khi key, fill, rim có vai trò rõ ràng, object không bị cháy sáng hay đen thui."
+        },
+        {
+          "criterion": "Bố cục camera",
+          "weight": 20,
+          "description": "Đạt khi crate gọn trong khung, không bị cắt, có khoảng thở hợp lý."
+        },
+        {
+          "criterion": "Chất lượng render",
+          "weight": 15,
+          "description": "Đạt khi ảnh ít nhiễu, bóng đổ và vùng tối còn chi tiết."
+        },
+        {
+          "criterion": "Lưu và bàn giao",
+          "weight": 15,
+          "description": "Đạt khi ảnh PNG và file scene được lưu đúng tên, đúng thư mục."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Arnold",
+          "vi": "Renderer Arnold"
+        },
+        {
+          "en": "Area Light",
+          "vi": "Đèn vùng"
+        },
+        {
+          "en": "Key Light",
+          "vi": "Đèn chính"
+        },
+        {
+          "en": "Fill Light",
+          "vi": "Đèn phụ"
+        },
+        {
+          "en": "Rim Light",
+          "vi": "Đèn viền"
+        },
+        {
+          "en": "RenderView",
+          "vi": "Cửa sổ xem render"
+        }
+      ]
+    },
+    "07-topology-hard-surface": {
+      "slug": "07-topology-hard-surface",
+      "title": "Topology & hard-surface: support loop, bevel",
+      "level": "intermediate",
+      "order": 7,
+      "duration": 75,
+      "summary": "Dựng panel hard-surface sạch bằng support loop, bevel và kiểm soát bóng khi smooth.",
+      "objectives": [
+        "Đánh giá topology qua edge flow, smooth preview.",
+        "Đặt support loop đúng chỗ giữ cạnh sắc.",
+        "Dùng bevel nhiều segment kiểm soát highlight.",
+        "Kiểm tra n-gon, vertex trùng, độ dày trước khi bàn giao."
+      ],
+      "sections": [
+        {
+          "heading": "Topology sạch là gì",
+          "body": "<p>Topology tốt là mesh có <strong>edge flow</strong> chạy theo hình dáng và chịu được biến dạng. Với hard-surface, bạn cần mặt quad đều, cạnh thẳng hàng và không có n-gon ở vùng nhìn thấy. Smooth preview bằng phím <code>3</code> là bài kiểm tra nhanh nhất: chỗ nào bóng bị gợn hoặc lõm là chỗ topology có vấn đề.</p><p>Đừng chạy theo số lượng face thấp bằng mọi giá. Mật độ face nên đủ để giữ hình, đặc biệt quanh góc bo và lỗ. Một panel 2.000 face sạch tốt hơn 200 face bị méo. Trước khi thêm chi tiết, hãy chắc mesh gốc đã đúng tỉ lệ và hướng.</p>"
+        },
+        {
+          "heading": "Support loop cho hard-surface",
+          "body": "<p><strong>Support loop</strong> là các vòng cạnh đặt gần một cạnh hoặc góc để giữ hình khi subdivide. Không có support loop, bevel sẽ bị bóp mất khi smooth; có loop, cạnh vẫn sắc nhưng vẫn nhận được highlight mềm. Quy tắc thực dụng: hai loop đối xứng hai bên cạnh cần giữ.</p><p>Thêm loop bằng <code>Mesh Tools &gt; Insert Edge Loop</code>. Khoảng cách từ loop đến cạnh quyết định độ sắc: càng gần càng cứng. Với panel, đặt loop cách cạnh khoảng 1/10 kích thước mặt. Kiểm tra bằng smooth preview và chỉnh lại nếu bóng bị gắt. Đừng để loop chạy xuyên qua lỗ hoặc cắt qua n-gon.</p>"
+        },
+        {
+          "heading": "Bevel và kiểm soát bóng",
+          "body": "<p>Chọn cạnh, nhấn <code>Ctrl+B</code> hoặc dùng <code>Edit Mesh &gt; Bevel</code>. Với hard-surface, đặt <strong>Segments</strong> từ 2 đến 4 và <strong>Fraction</strong> nhỏ để bo mảnh. Bevel đều trên các cạnh cùng hướng giúp highlight chạy liên tục. Nếu bevel bị rối ở góc, giảm số segment hoặc xử lý góc bằng tay.</p><p>Sau khi bevel, dùng <code>Mesh Display &gt; Soften Edge</code> hoặc <code>Harden Edge</code> để chỉnh cách tính pháp tuyến. Với cạnh bo nhỏ, soften giúp bóng mượt; với mặt phẳng lớn, harden giữ cảm giác cứng. Luôn kiểm tra dưới ánh sáng thật trong scene, không chỉ nhìn wireframe.</p>"
+        },
+        {
+          "heading": "Kiểm tra trước khi chốt",
+          "body": "<p>Bật smooth preview và xoay camera quanh object ít nhất một vòng. Tìm các dấu hiệu: bóng gợn hình chữ Z, cạnh bị lõm, mặt tối bất thường. Dùng <code>Mesh &gt; Cleanup</code> để dò vertex trùng, face hở và n-gon. Với panel, kiểm tra cả mặt sau vì đó là nơi dễ bỏ sót lỗi nhất.</p><p>Cuối cùng, xóa history bằng <code>Edit &gt; Delete by Type &gt; History</code>, đặt tên <code>prop_panel_01</code> và lưu file. Nếu asset sẽ được rig hoặc nằm trong game engine, hãy đảm bảo mọi cạnh đều kín và không có mặt trùng. Ghi lại số face để so sánh giữa các phiên bản.</p><p>Với asset game, topology còn phải tính đến số lượng vertex và cách engine chia nhỏ mesh; với asset phim, ưu tiên hình dáng và khả năng biến dạng. Hỏi rõ mục đích trước khi dựng để không phải làm lại. Đặt tên object theo chuẩn của dự án ngay từ đầu.</p><p>Support loop không cần chạy khắp mesh, chỉ cần bao quanh vùng cần giữ; loop thừa làm mesh nặng và khó sửa về sau. Dùng phím <code>3</code> để kiểm tra và phím <code>1</code> để quay lại, tránh làm việc lâu trong smooth preview.</p><p>Nếu highlight bị đứt ở góc, kiểm tra xem bevel có bị chồng lên nhau không; giảm Fraction hoặc bevel riêng từng cạnh là cách xử lý nhanh. Bevel đều hai bên cạnh giúp bóng đối xứng.</p><p>Lưu một bản trước khi xóa history để có thể quay lại chỉnh bevel; với asset quan trọng, giữ thêm file .ma để dễ so sánh bằng text. Nếu mesh có lỗ, vá bằng <code>Edit Mesh &gt; Fill Hole</code> trước khi cleanup, và đừng để n-gon ở mặt trước.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Panel hard-surface có support loop",
+        "brief": "Dựng panel từ cube, bo cạnh, giữ hình bằng loop đối xứng.",
+        "steps": [
+          "Tạo cube, scale thành panel 3 x 0.4 x 2, đổi tên prop_panel_01.",
+          "Thêm hai lỗ vuông bằng cách chọn face, extrude âm và xóa face bên trong.",
+          "Bevel các cạnh ngoài và cạnh lỗ với Segments = 3, Fraction nhỏ.",
+          "Thêm hai support loop quanh mỗi lỗ bằng Mesh Tools > Insert Edge Loop.",
+          "Bật smooth preview bằng phím 3, kiểm tra highlight và sửa chỗ bóng gợn.",
+          "Chạy Mesh > Cleanup, xóa history, lưu bai07_tenban.mb."
+        ],
+        "deliverable": "Panel tên prop_panel_01 có hai lỗ, bevel 3 segments, support loop đối xứng, smooth preview sạch, không n-gon lộ."
+      },
+      "rubric": [
+        {
+          "criterion": "Topology tổng thể",
+          "weight": 25,
+          "description": "Đạt khi mesh chủ yếu quad, edge flow theo hình dáng, không n-gon lộ."
+        },
+        {
+          "criterion": "Support loop",
+          "weight": 30,
+          "description": "Đạt khi mỗi cạnh cần giữ có loop đối xứng, khoảng cách hợp lý, không cắt lỗ."
+        },
+        {
+          "criterion": "Bevel và highlight",
+          "weight": 20,
+          "description": "Đạt khi bevel đều, highlight liên tục, không đứt ở góc."
+        },
+        {
+          "criterion": "Kiểm tra smooth",
+          "weight": 15,
+          "description": "Đạt khi smooth preview không bóng gợn hay cạnh lõm."
+        },
+        {
+          "criterion": "Dọn mesh và lưu",
+          "weight": 10,
+          "description": "Đạt khi Mesh Cleanup sạch lỗi chính, history đã xóa, file đúng tên."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Topology",
+          "vi": "Cấu trúc lưới"
+        },
+        {
+          "en": "Edge Flow",
+          "vi": "Hướng chạy của cạnh"
+        },
+        {
+          "en": "Support Loop",
+          "vi": "Vòng cạnh giữ hình"
+        },
+        {
+          "en": "N-gon",
+          "vi": "Mặt nhiều hơn bốn cạnh"
+        },
+        {
+          "en": "Hard-surface",
+          "vi": "Bề mặt cứng"
+        },
+        {
+          "en": "Bevel",
+          "vi": "Vát cạnh"
+        }
+      ]
+    },
+    "08-rigging-co-ban": {
+      "slug": "08-rigging-co-ban",
+      "title": "Rigging cơ bản: joint, skin, IK",
+      "level": "intermediate",
+      "order": 8,
+      "duration": 75,
+      "summary": "Tạo chuỗi xương chân, gắn da, tô weight, điều khiển IK bằng pole vector.",
+      "objectives": [
+        "Tạo chuỗi joint đúng hướng và đúng tên.",
+        "Bind skin và kiểm tra biến dạng cơ bản.",
+        "Tô skin weight bằng Paint Skin Weights Tool.",
+        "Dựng IK handle kèm pole vector và test chuyển động."
+      ],
+      "sections": [
+        {
+          "heading": "Tạo chuỗi xương",
+          "body": "<p>Chuyển sang menu Rigging, chọn <code>Skeleton &gt; Create Joints</code>. Click lần lượt từ hông xuống đầu gối, xuống cổ chân, nhấn Enter để kết thúc. Mỗi joint nối với joint trước, tạo thành chuỗi. Đặt tên ngay: <code>joint_hip</code>, <code>joint_knee</code>, <code>joint_ankle</code>.</p><p>Joint phải nằm đúng vị trí giải phẫu, không nằm ngoài mesh. Với chân, đặt knee hơi lệch về trước để IK biết hướng gập. Chạy <code>Skeleton &gt; Orient Joint</code> để chuẩn hóa trục xoay; nếu bỏ qua bước này, về sau xoay joint sẽ lệch trục. Kiểm tra bằng cách xoay thử từng joint rồi hoàn tác.</p>"
+        },
+        {
+          "heading": "Bind skin",
+          "body": "<p>Chọn toàn bộ joint trước, sau đó chọn mesh cuối cùng, rồi chạy <code>Skin &gt; Bind Skin &gt; Smooth Bind</code>. Thứ tự chọn rất quan trọng: joint là cha, mesh là con. Trong options, để <strong>Max Influences</strong> = 4 để mesh không bị quá nhiều joint chi phối.</p><p>Bind xong, thử xoay joint_hip và quan sát mesh. Nếu mesh không đi theo, kiểm tra lại thứ tự chọn và lịch sử transform. Nếu mesh bị co kéo mạnh ở khớp, đó là dấu hiệu weight chưa đúng — sang bước tô weight. Đừng xóa history sau khi bind vì sẽ mất liên kết skin.</p>"
+        },
+        {
+          "heading": "Tô skin weight",
+          "body": "<p>Chọn mesh, mở <code>Skin &gt; Edit Smooth Skin &gt; Paint Skin Weights Tool</code>. Trong Attribute Editor, chọn joint cần tô, đặt giá trị <strong>Value</strong> từ 0 đến 1 và tô trực tiếp lên mesh. Weight 1 nghĩa là joint điều khiển hoàn toàn vùng đó; 0 là không ảnh hưởng.</p><p>Ba chế độ hay dùng: <strong>Add</strong> để tăng ảnh hưởng, <strong>Replace</strong> để đặt giá trị tuyệt đối, <strong>Smooth</strong> để làm mềm vùng chuyển tiếp. Với khớp gối, tô đều hai bên để da gập tự nhiên. Bật wireframe để thấy vùng tô, và luôn test bằng cách xoay joint sau mỗi lần chỉnh.</p>"
+        },
+        {
+          "heading": "IK handle và pole vector",
+          "body": "<p>Chọn <code>Skeleton &gt; Create IK Handle</code>, click vào joint_hip rồi joint_ankle. Một IK handle xuất hiện; kéo handle, cả chuỗi chân sẽ chuyển động. Dùng solver <strong>ikRPsolver</strong> cho tay và chân để kiểm soát hướng gập.</p><p>Để chân không gập sai hướng, tạo <strong>pole vector</strong>: chọn IK handle, sau đó chọn một control đặt phía trước đầu gối, chạy <code>Constraint &gt; Pole Vector</code>. Di chuyển control này để chỉnh hướng gối. Cuối cùng, khóa các thuộc tính không dùng trên handle và lưu scene. Test bằng cách di chuyển handle đến ba vị trí khác nhau.</p><p>Joint trong Maya có trục xoay riêng; trục X thường là trục gập. Nếu trục bị lệch, chuyển sang xoay bằng <code>E</code> và kiểm tra từng joint. Với chân, hông và gối nên thẳng hàng trên mặt phẳng đứng. Joint gốc nên đặt tên rõ ràng vì nó là cha của cả chuỗi.</p><p>Nếu mesh có nhiều phần rời, hãy bind từng phần hoặc gộp mesh trước; bind nhầm thứ tự rất dễ sửa bằng cách xóa skin và làm lại, đừng cố sửa weight khi liên kết gốc đã sai. Max Influences quá cao làm mesh nặng và khó kiểm soát.</p><p>Weight chuẩn hóa (normalized) đảm bảo tổng ảnh hưởng của các joint bằng 1; nếu một vertex có tổng nhỏ hơn 1, mesh sẽ co lại khi cử động. Dùng Smooth để làm đều vùng chuyển tiếp. Tô weight ở chế độ Replace cho vùng mới, Smooth cho vùng chuyển tiếp.</p><p>Đặt tên control theo chức năng, ví dụ ctrl_foot_ik; khóa translate và rotate không cần thiết trên control để animator không vô tình phá rig. Lưu thêm một bản test trước khi tinh chỉnh weight. Pole vector nên nằm phía trước đầu gối, không nằm ngang.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Rig chân cơ bản với IK",
+        "brief": "Tạo chuỗi ba joint, bind một mesh chân và điều khiển bằng IK có pole vector.",
+        "steps": [
+          "Tạo mesh chân đơn giản từ cylinder, đặt tên geo_leg_01.",
+          "Dùng Skeleton > Create Joints tạo joint_hip, joint_knee, joint_ankle nằm trong mesh.",
+          "Chạy Skeleton > Orient Joint, sau đó chọn joints rồi mesh và Skin > Bind Skin > Smooth Bind.",
+          "Mở Paint Skin Weights Tool, tô weight cho vùng hông, gối và cổ chân.",
+          "Tạo IK Handle từ hip đến ankle, thêm control và Constraint > Pole Vector.",
+          "Di chuyển handle đến ba vị trí, kiểm tra mesh không rách và lưu bai08_tenban.mb."
+        ],
+        "deliverable": "Mesh geo_leg_01 được bind với chuỗi ba joint, có IK handle và pole vector; di chuyển handle khiến chân gập đúng hướng, không rách mesh."
+      },
+      "rubric": [
+        {
+          "criterion": "Chuỗi joint",
+          "weight": 25,
+          "description": "Đạt khi đủ ba joint, đúng vị trí trong mesh, đúng tên và đã orient."
+        },
+        {
+          "criterion": "Bind skin",
+          "weight": 25,
+          "description": "Đạt khi mesh đi theo joint ngay khi xoay và không bị tách rời."
+        },
+        {
+          "criterion": "Skin weight",
+          "weight": 25,
+          "description": "Đạt khi vùng khớp gập mượt, không có vertex bị kéo dị thường."
+        },
+        {
+          "criterion": "IK và pole vector",
+          "weight": 25,
+          "description": "Đạt khi handle kéo được cả chuỗi và pole vector điều khiển đúng hướng gối."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Joint",
+          "vi": "Khớp xương"
+        },
+        {
+          "en": "Bind Skin",
+          "vi": "Gắn da vào xương"
+        },
+        {
+          "en": "Smooth Bind",
+          "vi": "Gắn da mượt"
+        },
+        {
+          "en": "Skin Weight",
+          "vi": "Trọng số da"
+        },
+        {
+          "en": "IK Handle",
+          "vi": "Tay điều khiển IK"
+        },
+        {
+          "en": "Pole Vector",
+          "vi": "Vector định hướng khớp"
+        }
+      ]
+    },
+    "09-animation-co-ban": {
+      "slug": "09-animation-co-ban",
+      "title": "Animation cơ bản: keyframe & Graph Editor",
+      "level": "intermediate",
+      "order": 9,
+      "duration": 60,
+      "summary": "Đặt key pose, dựng bóng nảy hai lần trong 120 frame, làm sạch tangent trong Graph Editor và kiểm tra bằng playblast.",
+      "objectives": [
+        "Đặt key pose và breakdown đúng thứ tự trên Time Slider.",
+        "Điều khiển timing và spacing cho bóng nảy có trọng lượng.",
+        "Chỉnh tangent, interpolation và cycle trong Graph Editor.",
+        "Xuất playblast và nhận diện lỗi floaty, trượt, popping."
+      ],
+      "sections": [
+        {
+          "heading": "Key pose, breakdown và thanh thời gian",
+          "body": "<p>Animation bắt đầu bằng việc chốt <strong>key pose</strong> (tư thế khóa) chứ không phải vẽ từng frame. Trong Maya, chọn object, đặt <strong>Time Slider</strong> về frame cần khóa rồi nhấn <code>S</code> để key toàn bộ transform; muốn key riêng một kênh thì chuột phải lên kênh trong Channel Box và chọn Key Selected. Với quả bóng, chỉ cần key <code>translateY</code>, <code>translateX</code> và <code>scale</code>.</p><p>Ba loại key cần phân biệt: <strong>extreme</strong> là tư thế cao nhất hoặc thấp nhất, <strong>breakdown</strong> là tư thế trung gian quyết định đường đi, và <strong>inbetween</strong> do Maya nội suy. Dùng <code>cmds.setKeyframe(ball, attribute='translateY', time=1)</code> để đặt key bằng script; <code>cmds.currentTime(1, update=True)</code> đưa timeline về frame mong muốn. Đặt key pose trước, breakdown sau, rồi mới tinh chỉnh.</p><p>Bật <strong>Playback</strong> ở 24 fps và xem toàn bộ trước khi sửa từng frame. Đặt tên object là <code>ball_01</code> và tắt Auto Key để tránh vô tình tạo key khi đang xem.</p><p>Trước khi key, đặt lại pivot về tâm hình học để squash không kéo lệch vị trí. Giữ một file blocking riêng để quay lại khi curve đã rối; đừng sửa trực tiếp trên bản đã playblast.</p>"
+        },
+        {
+          "heading": "Bóng nảy: timing và spacing",
+          "body": "<p>Một cú nảy chuẩn có các pha: rơi, <strong>contact</strong> (chạm đất), squash, bật lên, đạt đỉnh, rơi lại. Với bài 120 frame và hai lần nảy, có thể chia: frame 1 thả bóng, 12 chạm lần một, 18 nén mạnh nhất, 30 bật lên, 42 đỉnh, 60 chạm lần hai, 72 đỉnh thứ hai, 90 lăn nhẹ, 120 dừng.</p><p><strong>Timing</strong> là khoảng cách giữa các key; <strong>spacing</strong> là khoảng cách giữa các vị trí trong từng frame. Chỗ rơi gần đất phải nhanh, spacing lớn; gần đỉnh phải chậm, spacing nhỏ. Nếu để đều nhau, bóng sẽ “floaty” — lơ lửng như bay. Dùng <code>cmds.setKeyframe</code> cho từng pose rồi kéo key trên Time Slider để đổi timing.</p><p>Khi squash, giữ thể tích: bóng dẹt theo Y thì phải nở theo X và Z. Scale không nên vượt quá 1.3 hoặc nhỏ hơn 0.7 ở bài cơ bản.</p><p>Đừng đặt key ở mọi frame; chỉ key tại điểm đổi hướng và điểm chạm. Nếu bóng dừng quá lâu ở đỉnh, xóa bớt một key và để interpolation tự nhiên làm việc.</p>"
+        },
+        {
+          "heading": "Graph Editor, tangent và cycle",
+          "body": "<p>Mở <strong>Graph Editor</strong> bằng <code>Windows &gt; Animation Editors &gt; Graph Editor</code>. Chọn curve translateY, bạn thấy các điểm key và <strong>tangent</strong> (tiếp tuyến). Tangent quyết định cảm giác nặng nhẹ: <strong>flat</strong> cho điểm dừng, <strong>linear</strong> cho chuyển động đều, <strong>auto</strong> hoặc <strong>spline</strong> cho chuyển động mềm. Với contact, nên làm phẳng tangent để bóng không bị trượt.</p><p>Có thể chỉnh bằng <code>cmds.keyTangent(ball, attribute='translateY', time=(1, 120), inTangentType='auto', outTangentType='auto')</code>. Khi cần lặp, dùng <code>cmds.setInfinity(ball, attribute='translateY', preInfinite='constant', postInfinite='constant')</code>; chọn <strong>Cycle</strong> trong Graph Editor nếu muốn lặp có kiểm soát. Đổi nhiều key cùng lúc bằng <code>cmds.scaleKey</code> để giãn hoặc nén timing.</p><p>Đừng để curve có tangent gãy đột ngột ở giữa chuyển động; nó tạo “pop”. Chọn tất cả key rồi dùng <strong>Set Tangents to Auto</strong> để làm sạch trước khi tinh chỉnh tay.</p><p>Khi có nhiều curve, chỉ hiện curve đang chọn để tránh sửa nhầm. Đặt marker hoặc ghi chú trong dope sheet nếu phải bàn giao cho người khác.</p>"
+        },
+        {
+          "heading": "Playblast và lỗi thường gặp",
+          "body": "<p>Playblast là bản xem trước nhanh, không thay thế render nhưng đủ để đánh giá chuyển động. Chạy <code>cmds.playblast(filename='D:/maya/bai09_ball.mov', format='qt', compression='H.264', quality=100, widthHeight=(1280, 720), percent=100, forceOverwrite=True, viewer=False)</code> sau khi đặt timeline 1–120. Xem ở tốc độ thật, không tua từng frame.</p><p>Ba lỗi hay gặp: <strong>floaty</strong> do spacing đều và thiếu key nén; <strong>trượt</strong> do contact không giữ đúng vị trí X; <strong>popping</strong> do tangent gãy, key trùng frame hoặc cycle lệch. Sửa bằng cách thêm breakdown, khóa contact hai frame liền nhau, và làm phẳng tangent tại điểm chạm.</p><p>Cuối cùng, kiểm tra silhouette: tắt lưới, nhìn bóng đen trên nền sáng. Nếu bóng không đọc được hướng nảy, sửa pose trước khi sửa curve.</p><p>Lưu playblast theo version và ghi frame lỗi ngay dưới video. So sánh bản mới với bản cũ đặt cạnh nhau để có mốc tham chiếu trước khi sửa.</p><p>Nếu playblast bị giật, kiểm tra fps của scene và bật cache playback; đừng đánh giá chuyển động khi máy đang tụt frame.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Bóng nảy hai lần trong 120 frame",
+        "brief": "Dựng quả bóng nảy có squash và stretch, làm sạch curve rồi xuất playblast.",
+        "steps": [
+          "Tạo sphere, đặt tên ball_01, đưa pivot về tâm bóng.",
+          "Đặt key pose tại frame 1, 12, 18, 30, 42, 60, 72, 90 và 120 theo nhịp đã định.",
+          "Thêm breakdown ở các frame 6, 24, 36, 54, 66, 84 để chỉnh đường rơi.",
+          "Mở Graph Editor, đổi tangent contact sang flat và kiểm tra spacing bằng curve.",
+          "Thêm squash 0.8 theo Y và 1.15 theo X, Z ở frame chạm; giữ thể tích.",
+          "Xuất playblast 1–120 và ghi lại ba lỗi cần sửa."
+        ],
+        "deliverable": "File ball_01.mb có hai cú nảy trong 120 frame, curve sạch, squash giữ thể tích và playblast 1280 x 720."
+      },
+      "rubric": [
+        {
+          "criterion": "Key pose và breakdown",
+          "weight": 20,
+          "description": "Đạt khi đủ pose chính, breakdown quyết định đường đi và không thiếu contact."
+        },
+        {
+          "criterion": "Timing và spacing",
+          "weight": 30,
+          "description": "Đạt khi bóng nhanh gần đất, chậm gần đỉnh, hai cú nảy có độ cao giảm dần."
+        },
+        {
+          "criterion": "Tangent và Graph Editor",
+          "weight": 20,
+          "description": "Đạt khi tangent contact phẳng, curve không gãy và cycle đúng."
+        },
+        {
+          "criterion": "Squash, stretch và thể tích",
+          "weight": 15,
+          "description": "Đạt khi bóng dẹt đúng lúc chạm, nở theo X và Z, không bị bóp méo."
+        },
+        {
+          "criterion": "Playblast và xử lý lỗi",
+          "weight": 15,
+          "description": "Đạt khi playblast đủ 120 frame, không popping và có ghi chú lỗi đã sửa."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Keyframe",
+          "vi": "Khung hình khóa"
+        },
+        {
+          "en": "Graph Editor",
+          "vi": "Trình biên tập đồ thị"
+        },
+        {
+          "en": "Tangent",
+          "vi": "Tiếp tuyến"
+        },
+        {
+          "en": "Interpolation",
+          "vi": "Nội suy"
+        },
+        {
+          "en": "Cycle",
+          "vi": "Chu kỳ lặp"
+        },
+        {
+          "en": "Playblast",
+          "vi": "Xem trước chuyển động"
+        }
+      ]
+    },
+    "10-render-nang-cao": {
+      "slug": "10-render-nang-cao",
+      "title": "Render nâng cao: render layer, AOV, Arnold",
+      "level": "intermediate",
+      "order": 10,
+      "duration": 75,
+      "summary": "Dựng camera, ba điểm sáng với HDRI Arnold, cân sampling và AOV, xuất EXR và kiểm tra artifact trước khi render sequence.",
+      "objectives": [
+        "Đặt camera, tiêu cự và resolution gate đúng khung hình.",
+        "Dựng ba điểm sáng kết hợp HDRI bằng area light Arnold.",
+        "Cân sampling, denoise và tách AOV cho hậu kỳ.",
+        "Xuất EXR, quản lý color management và kiểm tra artifact."
+      ],
+      "sections": [
+        {
+          "heading": "Camera, khung hình và độ phân giải",
+          "body": "<p>Bắt đầu bằng <strong>camera</strong> render riêng, không dùng perspective viewport. Chọn <code>Create &gt; Cameras &gt; Camera</code>, đặt tên <code>cam_hero</code>, rồi khóa camera bằng biểu tượng ổ khóa trong Channel Box. Tiêu cự 50 mm cho cảm giác gần mắt người; 85 mm nén phông và làm sản phẩm nổi khối; 35 mm phù hợp không gian rộng nhưng dễ méo ở rìa.</p><p>Bật <strong>Resolution Gate</strong> trong viewport để thấy đúng vùng ảnh. Đặt tỉ lệ 16:9, độ phân giải 1920 × 1080 cho bản xem, 2560 × 1440 nếu cần in. Dùng <code>cmds.setAttr('defaultResolution.width', 1920)</code> và <code>cmds.setAttr('defaultResolution.height', 1080)</code> để cố định đầu ra. Căn vật thể theo đường một phần ba, chừa khoảng thở phía trên và dưới.</p><p>Kiểm tra <strong>safe action</strong> và <strong>safe title</strong> nếu ảnh sẽ lên màn hình; đừng để chi tiết quan trọng sát mép. Với still life, hạ camera ngang tầm vật thể thay vì nhìn từ trên xuống.</p><p>Nếu camera bị nghiêng, đưa roll về 0 và chỉnh lại bằng phím rotate; đừng để camera nghiêng ngoài ý muốn vì hậu kỳ rất khó sửa.</p>"
+        },
+        {
+          "heading": "Ba điểm sáng và HDRI với Arnold",
+          "body": "<p>Dựng <strong>key light</strong> là <strong>area light</strong> lớn đặt chếch 45° một bên, cao hơn vật thể. <strong>Fill light</strong> nhỏ hơn, yếu hơn, đặt phía đối diện để mở vùng tối. <strong>Rim light</strong> đặt sau lưng, chiếu vào viền để tách vật khỏi nền. Tỉ lệ thực dụng: key 100%, fill 25–40%, rim 60–80%.</p><p>Thêm <strong>HDRI</strong> bằng <code>cmds.shadingNode('aiSkyDomeLight', asLight=True)</code>, gán file .hdr vào <code>color</code>, giảm <code>intensity</code> để chỉ đóng vai trò môi trường. Ánh sáng Arnold dùng đơn vị vật lý; tăng <code>exposure</code> theo bậc 1 để nhân đôi độ sáng thay vì nhảy số lớn. Với <code>cmds.setAttr('aiSkyDomeLight1.exposure', 0.5)</code>, ảnh sáng hơn một nửa stop.</p><p>Đặt area light đủ lớn để bóng đổ mềm; bóng quá gắt thường do đèn nhỏ hoặc ở quá xa. Kiểm tra phản xạ trên vật liệu bóng bằng RenderView trước khi tăng sample.</p><p>Đừng đặt HDRI quá sáng; nếu nền bị cháy, giảm exposure của dome trước khi giảm đèn chính. Ghi lại giá trị đèn để tái sử dụng cho shot sau.</p>"
+        },
+        {
+          "heading": "Sampling, AOV và denoise",
+          "body": "<p>Trong Arnold Render Settings, <strong>Camera (AA)</strong> là mẫu gốc; các mẫu diffuse, specular, transmission nhân theo. Với still life, 64 mẫu thường đủ sau denoise; 128 mẫu dùng khi có vật liệu mờ, phản xạ phức tạp hoặc cần bản sạch để comp. Tăng sample làm chậm render theo cấp số, nên chỉ tăng khi artifact còn thấy rõ.</p><p>Bật <strong>denoiser</strong> (OIDN hoặc Noice) và <strong>adaptive sampling</strong> để dồn mẫu vào vùng nhiễu. Đặt <strong>clamp</strong> hợp lý để giảm firefly nhưng đừng làm mất highlight. <strong>AOV</strong> (lớp kết xuất riêng) tách beauty, diffuse, specular, shadow và Z; mỗi AOV là một file EXR riêng khi render sequence.</p><p>Dùng <strong>RenderView</strong> để so sánh 64 và 128 mẫu ở cùng camera, cùng đèn. Đừng đánh giá nhiễu trên màn hình laptop đã nén; zoom 100% và xem vùng tối.</p><p>Với vật liệu kim loại, tăng specular samples thay vì tăng toàn bộ Camera AA; cách này tiết kiệm thời gian hơn. Nếu bề mặt vẫn lốm đốm, kiểm tra roughness trước khi tăng mẫu.</p>"
+        },
+        {
+          "heading": "Render Sequence, EXR và kiểm tra artifact",
+          "body": "<p>Đặt <strong>Renderable Camera</strong> là <code>cam_hero</code>, chọn <strong>Render Sequence</strong> trong menu Render, đặt frame range và thư mục đầu ra. Lưu <strong>EXR 16-bit</strong> cho hậu kỳ, kèm một bản PNG 8-bit để xem nhanh. Bật <strong>color management</strong> ACEScg cho scene làm việc và view transform sRGB khi xem.</p><p>Render thử một frame bằng <code>cmds.arnoldRender(camera='cam_hero')</code> trước khi chạy cả sequence. Kiểm tra từng frame mẫu: nhiễu hạt ở vùng tối, firefly trắng, banding trên nền gradient, vùng cháy mất chi tiết, alpha sai ở mép. Nếu có, sửa đèn hoặc vật liệu thay vì tăng sample vô hạn.</p><p>Đặt tên file theo mẫu <code>shot010_beauty_v001.####.exr</code>, kiểm tra số frame khớp timeline, và mở lại file EXR bằng phần mềm khác để chắc không lỗi metadata.</p><p>Đặt tên thư mục theo shot và version, tránh để lẫn render test với render chính. Kiểm tra dung lượng ổ trước khi chạy sequence dài và xóa file test sau khi đối chiếu.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Still life ba vật thể với Arnold",
+        "brief": "Dựng still life có ba điểm sáng, HDRI, ba AOV và so sánh hai mức sample.",
+        "steps": [
+          "Sắp ba vật thể đơn giản, đặt camera 50 mm và bật resolution gate 1920 x 1080.",
+          "Tạo key, fill, rim bằng area light; thêm aiSkyDomeLight với file HDRI.",
+          "Đặt exposure và intensity theo tỉ lệ, kiểm tra bóng đổ trong RenderView.",
+          "Bật ba AOV beauty, shadow và Z; render thử một frame ở 64 mẫu.",
+          "Tăng lên 128 mẫu, render lại cùng camera và lưu hai ảnh để so sánh.",
+          "Xuất chuỗi EXR 16-bit và ghi chú artifact còn lại."
+        ],
+        "deliverable": "Scene still life có camera cam_hero, ba đèn area, HDRI, ba AOV, hai ảnh so sánh 64/128 mẫu và chuỗi EXR."
+      },
+      "rubric": [
+        {
+          "criterion": "Camera và khung hình",
+          "weight": 20,
+          "description": "Đạt khi camera render riêng, tiêu cự hợp lý, bố cục cân và không cắt vật thể."
+        },
+        {
+          "criterion": "Ba điểm sáng và HDRI",
+          "weight": 30,
+          "description": "Đạt khi key, fill, rim rõ vai trò, HDRI chỉ làm môi trường và bóng đổ mềm."
+        },
+        {
+          "criterion": "Sampling và denoise",
+          "weight": 20,
+          "description": "Đạt khi 64 mẫu sạch sau denoise, 128 mẫu cải thiện rõ và không firefly."
+        },
+        {
+          "criterion": "AOV",
+          "weight": 15,
+          "description": "Đạt khi ba AOV được bật đúng, file riêng và khớp frame."
+        },
+        {
+          "criterion": "Xuất EXR và color",
+          "weight": 15,
+          "description": "Đạt khi EXR 16-bit đúng tên, color management nhất quán và không banding."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Area Light",
+          "vi": "Đèn vùng"
+        },
+        {
+          "en": "Key Light",
+          "vi": "Đèn chính"
+        },
+        {
+          "en": "Fill Light",
+          "vi": "Đèn phụ"
+        },
+        {
+          "en": "Rim Light",
+          "vi": "Đèn viền"
+        },
+        {
+          "en": "Sampling",
+          "vi": "Mẫu lấy sáng"
+        },
+        {
+          "en": "AOV",
+          "vi": "Lớp kết xuất riêng"
+        }
+      ]
+    },
+    "11-rigging-nang-cao": {
+      "slug": "11-rigging-nang-cao",
+      "title": "Rigging nâng cao: IK/FK, set driven key",
+      "level": "advanced",
+      "order": 11,
+      "duration": 90,
+      "summary": "Chuẩn hóa joint, dựng IK/FK switch bằng set driven key, bind weight và hoàn thiện control cho rig tay.",
+      "objectives": [
+        "Tạo chuỗi joint tay sạch và chuẩn hóa joint orientation.",
+        "Dựng IK handle, pole vector và switch IK/FK bằng set driven key.",
+        "Bind skin, tô weight và chuẩn hóa ảnh hưởng của joint.",
+        "Hoàn thiện controller, test ba pose và xử lý gimbal."
+      ],
+      "sections": [
+        {
+          "heading": "Skeleton và joint orientation",
+          "body": "<p>Một rig tay tốt bắt đầu từ chuỗi <strong>joint</strong> sạch. Tạo <code>joint_shoulder</code>, <code>joint_elbow</code>, <code>joint_wrist</code> bằng <code>Skeleton &gt; Create Joints</code>; click từ vai xuống cổ tay, nhấn Enter để kết thúc. Đặt joint nằm giữa khối mesh, không nổi ra ngoài bề mặt. Với tay, elbow nên hơi lệch về sau để IK biết hướng gập.</p><p>Sau khi tạo, chạy <code>cmds.OrientJoint(orient='xyz')</code> để chuẩn hóa trục xoay. Kiểm tra bằng cách xoay từng joint quanh trục X; nếu mesh gập đúng một mặt phẳng, orientation ổn. Đặt <strong>rotate order</strong> phù hợp và khóa các kênh không dùng.</p><p>Joint gốc là cha của cả chuỗi, nên đặt tên và vị trí chính xác trước khi bind. Nếu phải sửa vị trí sau khi bind, dùng <code>cmds.delete</code> để xóa skin rồi làm lại thay vì kéo joint đã có weight.</p><p>Bật hiển thị joint với kích thước lớn khi dựng để thấy trục xoay, sau đó trả lại kích thước nhỏ trước khi giao rig. Ghi lại hướng trục X của từng joint để người sau không phải đoán.</p>"
+        },
+        {
+          "heading": "IK handle, pole vector và IK/FK switch",
+          "body": "<p>Tạo <strong>IK handle</strong> từ shoulder đến wrist bằng <code>cmds.ikHandle(startJoint='joint_shoulder', endEffector='joint_wrist', solver='ikRPsolver')</code>. Kéo handle, cả chuỗi chạy theo. Thêm <strong>pole vector</strong> bằng một control đặt phía sau elbow và <code>cmds.poleVectorConstraint('ctrl_elbow', 'ikHandle1')</code> để điều khiển hướng gập.</p><p>Với <strong>IK/FK switch</strong>, tạo hai bộ điều khiển: FK control xoay từng joint, IK control kéo handle. Thêm thuộc tính <code>ikFk</code> trên control tổng bằng <code>cmds.addAttr(ctrl, ln='ikFk', attributeType='float', min=0, max=1, defaultValue=1, keyable=True)</code>. Dùng <code>cmds.setDrivenKeyframe</code> để khóa trọng số constraint theo giá trị 0 và 1, hoặc dùng <code>cmds.parentConstraint</code> với cùng cơ chế.</p><p>Đặt tên control theo chức năng, ví dụ <code>ctrl_hand_ik</code>, <code>ctrl_arm_fk</code>. Test cả hai trạng thái trước khi chuyển sang bước bind.</p><p>Pole vector nên đặt xa elbow và cao hơn một chút; nếu quá gần, hướng gập sẽ nhạy và dễ lật khi handle đi qua mặt phẳng. Giữ control này ngoài vùng mesh để animator dễ chọn.</p>"
+        },
+        {
+          "heading": "Smooth bind, weight và normalize",
+          "body": "<p>Chọn joint trước, mesh sau, rồi chạy <strong>Smooth Bind</strong> trong menu Skin. Có thể dùng <code>cmds.skinCluster(joints, mesh, tsb=True, normalizeWeights=1)</code>. Đặt <strong>Max Influences</strong> = 4 để mesh nhẹ và dễ kiểm soát. Bind xong, xoay thử vai và elbow; nếu mesh rách hoặc co, đó là vấn đề weight chứ không phải bind.</p><p>Tô weight bằng <strong>Paint Skin Weights Tool</strong>, chọn từng joint và dùng Add, Replace, Smooth. Vùng da gần khớp cần chuyển tiếp mềm; vùng xa khớp nên về 0. Chuẩn hóa bằng <code>cmds.NormalizeWeights(mesh)</code> để tổng ảnh hưởng của các joint bằng 1.</p><p>Với vùng vai phức tạp, thêm <strong>blend shape</strong> hoặc corrective shape bằng <code>cmds.blendShape</code> thay vì nhồi weight. Luôn test ở biên độ lớn hơn animation thật để lộ lỗi sớm.</p><p>Ở vùng nách và cổ tay, kiểm tra cả xoay ngoài và xoay trong; nếu da bị kẹp, giảm weight của joint bên cạnh thay vì tăng weight của joint chính. Dùng Smooth một lần rồi kiểm tra lại, tránh tô đi tô lại nhiều lần.</p>"
+        },
+        {
+          "heading": "Controller, hierarchy và test pose",
+          "body": "<p>Tạo control bằng <strong>NURBS curve</strong> thay vì joint trực tiếp. Vẽ hình tròn hoặc vuông, rồi dùng <code>cmds.controller</code> để biến curve thành controller có shape riêng; đổi màu và độ dày để dễ nhìn. Đặt control ở gốc joint, dùng <code>cmds.parent</code> để gắn vào hierarchy hợp lý, và khóa các kênh translate/rotate không cần thiết.</p><p>Gắn thuộc tính bằng <code>cmds.addAttr</code> và <code>cmds.connectAttr</code>; giữ hierarchy ngắn, tránh group rỗng trùng tên. Kiểm tra <strong>gimbal</strong>: xoay joint đến 90° quanh trục giữa, nếu hai trục còn lại trùng nhau thì đã gimbal lock. Đổi rotate order hoặc dùng Euler filter trong Graph Editor để làm sạch curve.</p><p>Test ba pose: rest, gập 90°, xoay cực đại. Mỗi pose lưu một screenshot và ghi chú lỗi. Rig chỉ được coi là xong khi cả ba pose không popping, không rách mesh và control không nằm ngoài tầm với.</p><p>Đặt màu control theo bên trái và bên phải để tránh nhầm khi làm việc với rig đối xứng. Ghi chú các kênh đã khóa trong README của rig và giữ một file test riêng.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Rig tay có IK/FK switch",
+        "brief": "Dựng chuỗi tay ba joint, thêm IK, FK, switch và ba pose kiểm tra.",
+        "steps": [
+          "Tạo mesh tay đơn giản từ cylinder, đặt tên geo_arm_01.",
+          "Tạo joint_shoulder, joint_elbow, joint_wrist và chạy OrientJoint theo trục xyz.",
+          "Tạo IK handle với ikRPsolver, thêm ctrl_elbow và poleVectorConstraint.",
+          "Tạo FK control cho từng joint, thêm thuộc tính ikFk và set driven key cho trọng số.",
+          "Bind skin, tô weight vai và elbow, chạy NormalizeWeights.",
+          "Lưu ba test pose rest, gập 90° và xoay cực đại, kiểm tra gimbal."
+        ],
+        "deliverable": "Rig tay có chuỗi joint sạch, IK handle kèm pole vector, switch IK/FK hoạt động, control rõ ràng và ba ảnh test pose."
+      },
+      "rubric": [
+        {
+          "criterion": "Joint và orientation",
+          "weight": 20,
+          "description": "Đạt khi ba joint đúng vị trí, đúng tên, trục xoay chuẩn và mesh gập đúng mặt phẳng."
+        },
+        {
+          "criterion": "IK và pole vector",
+          "weight": 20,
+          "description": "Đạt khi handle kéo cả chuỗi và pole vector điều khiển hướng elbow."
+        },
+        {
+          "criterion": "IK/FK switch",
+          "weight": 20,
+          "description": "Đạt khi switch chuyển mượt giữa hai trạng thái, không popping và không lệch pose."
+        },
+        {
+          "criterion": "Skin weight và normalize",
+          "weight": 25,
+          "description": "Đạt khi vai và elbow biến dạng mượt, tổng weight bằng 1, không rách mesh."
+        },
+        {
+          "criterion": "Controller và test pose",
+          "weight": 15,
+          "description": "Đạt khi control dễ chọn, hierarchy gọn, ba pose có ảnh và ghi chú gimbal."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Joint",
+          "vi": "Khớp xương"
+        },
+        {
+          "en": "IK Handle",
+          "vi": "Tay điều khiển IK"
+        },
+        {
+          "en": "Pole Vector",
+          "vi": "Vector cực"
+        },
+        {
+          "en": "Skin Weight",
+          "vi": "Trọng số da"
+        },
+        {
+          "en": "Set Driven Key",
+          "vi": "Khóa điều khiển theo thuộc tính"
+        },
+        {
+          "en": "Blend Shape",
+          "vi": "Biến đổi hình dạng"
+        }
+      ]
+    },
+    "12-simulation-vfx": {
+      "slug": "12-simulation-vfx",
+      "title": "Simulation & VFX: nCloth, nParticles",
+      "level": "advanced",
+      "order": 12,
+      "duration": 90,
+      "summary": "Dựng cờ nCloth có pin và collider, thêm nParticles, cache 120 frame rồi xuất Alembic và playblast.",
+      "objectives": [
+        "Tạo nCloth, nucleus và ghim cạnh vải bằng pin constraint.",
+        "Thiết lập collider, mass và các tham số co giãn hợp lý.",
+        "Dùng nParticles với field và tối ưu substeps khi sim.",
+        "Cache 120 frame, xuất Alembic và kiểm tra lỗi jitter."
+      ],
+      "sections": [
+        {
+          "heading": "nCloth và nucleus",
+          "body": "<p><strong>nCloth</strong> biến mesh polygon thành vải mô phỏng. Dựng một plane có chia nhỏ đủ dày, ví dụ 24 × 16, đặt tên <code>flag_geo</code>. Chọn mesh rồi vào <code>nMesh &gt; Create nCloth</code>. Maya tạo node <strong>nucleus</strong> giữ trọng lực và các trường dùng chung; mọi sim trong scene nên chia sẻ nucleus nếu cùng không gian.</p><p>Chọn preset mềm như Silk hoặc Denim để có điểm khởi đầu, sau đó chỉnh <code>mass</code>, <code>stretchResistance</code>, <code>compressionResistance</code> và <code>friction</code>. Vải cờ cần nhẹ, ít co giãn nhưng vẫn rũ. Đặt <code>gravity</code> trên nucleus theo đơn vị scene.</p><p>Ghim cạnh trên bằng <strong>pin constraint</strong> trong <code>nConstraint &gt; Pin</code>, chọn các vertex sát cột. Nếu không pin, vải sẽ rơi tự do. Kiểm tra bằng cách chạy 10 frame trước khi thêm chi tiết.</p><p>Đặt độ dày mesh đủ để collision ổn định; plane quá mỏng dễ tự xuyên khi gió mạnh. Trước khi sim, chạy Cleanup để bỏ vertex trùng và face hở, và kiểm tra hướng pháp tuyến của mặt vải.</p>"
+        },
+        {
+          "heading": "nParticles và field",
+          "body": "<p><strong>nParticles</strong> dùng cùng nucleus, rất hợp cho bụi, khói mỏng, tia lửa. Tạo emitter từ object hoặc điểm, đặt tên <code>emit_dust</code>, rồi chỉnh rate, lifespan và particle size. Với <strong>field</strong>, thêm <code>cmds.turbulence()</code> để tạo nhiễu, <code>cmds.air()</code> để đẩy hạt, hoặc <code>cmds.gravity()</code> nếu muốn tách khỏi trọng lực chung.</p><p>Field chỉ ảnh hưởng khi nằm trong bán kính và cùng nucleus. Kiểm tra hướng bằng cách xem mũi tên field trong viewport. Với hạt nhỏ, bật <strong>instancer</strong> hoặc render type phù hợp để thấy hình dạng; đừng để hạt mặc định trông như chấm tròn.</p><p>Tối ưu bằng cách giảm số hạt trước khi tăng chất lượng render. Một sim 20.000 hạt có kiểm soát tốt hơn 200.000 hạt hỗn loạn.</p><p>Nếu hạt bắn thành dòng thẳng, kiểm tra field có bị nhân đôi hoặc nằm sai parent. Giữ emitter và field trong cùng group để dễ bật tắt khi test, và giảm rate trước khi tăng số hạt.</p>"
+        },
+        {
+          "heading": "Cache, Alembic và tối ưu",
+          "body": "<p>Simulation chỉ ổn định khi được <strong>cache</strong>. Chọn nCloth hoặc nParticles, chạy <code>Cache &gt; Create Disk Cache</code> hoặc <code>cmds.CreateDiskCache()</code>, đặt frame range 1–120 và thư mục cache trong project. Cache giúp tua timeline không phải tính lại, đồng thời đảm bảo kết quả giống nhau giữa các lần mở file.</p><p>Khi bàn giao, xuất <strong>Alembic</strong> bằng <code>cmds.AbcExport(jobArg='-frameRange 1 120 -root |flag_grp -file D:/project/cache/flag_v001.abc')</code>. Alembic chỉ chứa hình học biến dạng, nhẹ hơn scene .mb và đọc được ở nhiều phần mềm. Giữ file cache gốc để sửa, chỉ gửi bản xuất cho downstream.</p><p>Tăng <strong>substeps</strong> và collision iterations vừa đủ; quá cao làm sim chậm mà không đẹp hơn. Kiểm tra file size trước khi publish.</p><p>Đặt tên cache theo asset và version, không dùng tên mặc định. Trước khi xuất Alembic, chọn đúng root và kiểm tra frame range bằng cách mở lại file; nếu thiếu frame, cache lại từ đầu thay vì nối tay.</p>"
+        },
+        {
+          "heading": "Lỗi thường gặp: jitter và explosion",
+          "body": "<p><strong>Jitter</strong> là rung lắc từng frame, thường do collision thickness quá nhỏ, substeps thấp hoặc mesh collider có hình học xấu. Tăng <code>thickness</code> của collider, tăng substeps lên 3–5, và làm sạch non-manifold trước khi sim. Với vải, giảm friction nếu các mặt dính vào nhau.</p><p><strong>Explosion</strong> xảy ra khi lực quá lớn, mass quá nhỏ hoặc scale scene sai. Kiểm tra unit scale, thử tăng mass, giảm stretch resistance và tắt các field không dùng. Nếu vải xuyên qua collider, tăng collision iterations trước khi tăng gravity.</p><p>Luôn <strong>playblast</strong> từ hai góc: camera chính và góc nhìn cạnh. Lỗi thường chỉ lộ ở góc không phải hero. Ghi lại frame lỗi, sửa một tham số mỗi lần, và cache lại từ frame 1 để so sánh công bằng.</p><p>Nếu sim vẫn nổ sau khi giảm lực, kiểm tra scale của mesh gốc và unit scale của scene; lỗi đơn vị thường bị bỏ qua. Ghi lại tham số cuối cùng vào README để tái tạo kết quả.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Cờ vải có pin, collider và cache",
+        "brief": "Dựng cờ nCloth ghim vào cột, thêm vật cản, cache 120 frame và xuất Alembic.",
+        "steps": [
+          "Tạo plane 24 x 16, đặt tên flag_geo và chuyển thành nCloth với preset mềm.",
+          "Ghim các vertex cạnh trái vào cột bằng pin constraint.",
+          "Tạo collider là cột hoặc sphere, bật collision và chỉnh thickness.",
+          "Thêm nParticles bụi với turbulence, kiểm tra field cùng nucleus.",
+          "Đặt substeps 4, chạy 1–120, cache và kiểm tra jitter ở hai góc camera.",
+          "Xuất Alembic frame 1–120 và playblast 1280 x 720."
+        ],
+        "deliverable": "Cờ nCloth có pin, collider, cache 120 frame, file Alembic và playblast; ghi chú tham số đã dùng."
+      },
+      "rubric": [
+        {
+          "criterion": "nCloth và pin",
+          "weight": 25,
+          "description": "Đạt khi vải ghim đúng cạnh, rũ tự nhiên và không tuột khỏi cột."
+        },
+        {
+          "criterion": "Collider và nucleus",
+          "weight": 20,
+          "description": "Đạt khi collider chặn vải đúng, không xuyên và dùng chung nucleus hợp lý."
+        },
+        {
+          "criterion": "nParticles và field",
+          "weight": 15,
+          "description": "Đạt khi hạt có hướng, mật độ hợp lý và field không làm nổ sim."
+        },
+        {
+          "criterion": "Cache và Alembic",
+          "weight": 25,
+          "description": "Đạt khi cache đủ 120 frame, tua lại ổn định và Alembic mở đúng hình."
+        },
+        {
+          "criterion": "Playblast và xử lý lỗi",
+          "weight": 15,
+          "description": "Đạt khi playblast hai góc, không jitter rõ và có ghi chú tham số."
+        }
+      ],
+      "terms": [
+        {
+          "en": "nCloth",
+          "vi": "Vải mô phỏng"
+        },
+        {
+          "en": "nParticles",
+          "vi": "Hạt mô phỏng"
+        },
+        {
+          "en": "Nucleus",
+          "vi": "Hệ mô phỏng trung tâm"
+        },
+        {
+          "en": "Collision",
+          "vi": "Va chạm"
+        },
+        {
+          "en": "Cache",
+          "vi": "Bộ nhớ đệm mô phỏng"
+        },
+        {
+          "en": "Solver",
+          "vi": "Bộ giải mô phỏng"
+        }
+      ]
+    },
+    "13-python-tool": {
+      "slug": "13-python-tool",
+      "title": "Python scripting & tool cơ bản",
+      "level": "advanced",
+      "order": 13,
+      "duration": 90,
+      "summary": "Viết tool rename bằng maya.cmds có kiểm tra trùng tên, undo chunk, giao diện PySide2 và nút shelf.",
+      "objectives": [
+        "Dùng Script Editor, maya.cmds và flag để thao tác scene.",
+        "Viết tool rename có validate, báo lỗi và undo đúng cách.",
+        "Phân biệt maya.cmds với OpenMaya API khi làm tool.",
+        "Đóng gói giao diện PySide2 và gắn tool lên shelf."
+      ],
+      "sections": [
+        {
+          "heading": "Script Editor và maya.cmds",
+          "body": "<p>Mở <strong>Script Editor</strong> bằng biểu tượng góc dưới phải, chuyển tab Python. Maya 2023.3 dùng Python 3, nên cú pháp print và string hiện đại đều dùng được. Gõ <code>import maya.cmds as cmds</code> rồi thử <code>cmds.polyCube(name='test_box')</code>; kết quả trả về là list tên object vừa tạo.</p><p>Hầu hết lệnh dùng <strong>flag</strong> thay cho đối số vị trí: <code>cmds.ls(selection=True)</code> lấy tên đầy đủ của object đang chọn, <code>cmds.getAttr('test_box.translateY')</code> đọc giá trị. Khi lệnh thất bại, Maya in lỗi ngay dưới dòng chạy; đọc kỹ tên flag và kiểu dữ liệu.</p><p>Dùng <code>cmds.warning</code> để báo lỗi mềm, <code>cmds.error</code> để dừng script. Không hard-code tên object; luôn lấy từ selection hoặc truyền vào. Chạy lại script nhiều lần phải cho cùng kết quả, không tạo rác.</p><p>Đặt tên biến rõ nghĩa và tách hàm xử lý khỏi phần giao diện. In ra số object đã đổi tên để người dùng biết tool chạy đúng, và giữ một bản script tối giản để debug khi cần.</p>"
+        },
+        {
+          "heading": "Tool rename có validate và undo",
+          "body": "<p>Bài toán: đổi tên các object đang chọn thành <code>prop_001</code>, <code>prop_002</code>… với số ba chữ số. Trước hết kiểm tra selection rỗng, sau đó lấy danh sách bằng <code>cmds.ls(selection=True)</code>. Sắp xếp theo tên để kết quả ổn định, rồi kiểm tra trùng đích danh trước khi đổi.</p><p>Bọc toàn bộ trong <code>cmds.undoInfo(openChunk=True)</code> và <code>cmds.undoInfo(closeChunk=True)</code> trong <code>finally</code> để một lần Ctrl+Z hoàn tác cả loạt. Với mỗi object, dùng <code>cmds.rename(obj, f'prop_{i:03d}')</code>; nếu tên đã tồn tại, dừng lại và báo bằng <code>cmds.warning</code> thay vì để Maya tự thêm hậu tố.</p><p>Kiểm tra sau khi chạy: số lượng object không đổi, không mất selection, và chạy lại lần hai phải báo lỗi rõ ràng thay vì đổi loạn tên.</p><p>Nếu muốn đổi tên theo thứ tự chọn, dùng thứ tự trong selection thay vì sắp xếp; hãy ghi rõ quy tắc trong tooltip để người dùng không bất ngờ. Không bao giờ đổi tên node hệ thống như defaultRenderGlobals.</p>"
+        },
+        {
+          "heading": "OpenMaya API và khi nào dùng",
+          "body": "<p><strong>maya.cmds</strong> là lớp lệnh dễ đọc, phù hợp cho tool nhỏ và thao tác scene. <strong>OpenMaya API</strong> truy cập dữ liệu trực tiếp, nhanh hơn khi lặp qua hàng nghìn vertex hoặc đọc mesh. Với tool rename, cmds là đủ; với tool kiểm tra UV hoặc bake weight, API tiết kiệm thời gian hơn.</p><p>Ví dụ đọc tên object bằng API: <code>import maya.api.OpenMaya as om</code>, lấy <code>om.MGlobal.getActiveSelectionList()</code>, rồi duyệt <code>MItSelectionList</code>. API không tự tạo undo như cmds, nên thao tác thay đổi scene vẫn nên bọc undo chunk. Đừng trộn hai lớp trong cùng một vòng lặp nếu không cần.</p><p>Quy tắc thực dụng: dùng cmds để tạo, xóa, nối node; dùng API để đọc dữ liệu lớn. Tool càng đơn giản càng dễ bảo trì cho người sau.</p><p>Đo thời gian chạy bằng time.time() trước khi tối ưu; đừng đổi sang API chỉ vì cảm giác nhanh hơn. Với tool nhỏ, độ rõ ràng quan trọng hơn vài mili giây tiết kiệm.</p>"
+        },
+        {
+          "heading": "PySide2, shelf button và bọc lỗi",
+          "body": "<p>Maya 2023 dùng <strong>PySide2</strong> (Qt 5). Tạo dialog bằng <code>from PySide2 import QtWidgets</code>, dựng <code>QDialog</code> với <code>QLineEdit</code> cho prefix và <code>QPushButton</code> để chạy. Giữ tham chiếu dialog ở biến toàn cục để cửa sổ không bị thu gom rác; gọi <code>dialog.show()</code> thay vì <code>exec_()</code> nếu muốn Maya tiếp tục dùng được.</p><p>Bọc phần xử lý chính trong <code>try/except</code>, hiển thị lỗi bằng <code>cmds.confirmDialog</code> hoặc <code>cmds.warning</code>. Test các trường hợp: không chọn gì, tên trùng, prefix rỗng, số lượng lớn hơn 999. Thêm nút vào shelf bằng <code>cmds.shelfButton</code> hoặc Shelf Editor, đặt icon và tooltip rõ ràng.</p><p>Cuối cùng, lưu tool thành file .py trong thư mục scripts của project và ghi chú phiên bản. Một tool tốt phải chạy được sau khi mở Maya mới mà không cần dọn scene thủ công.</p><p>Đặt tiêu đề và kích thước dialog cố định để cửa sổ không nhảy khi mở lại. Lưu đường dẫn file .py vào optionVar nếu tool cần tìm lại, và kiểm tra tool trên scene mới trước khi gắn shelf.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Tool rename prop có kiểm tra trùng tên",
+        "brief": "Viết script đổi tên object đang chọn thành prop_001 đến prop_999, có undo và dialog PySide2.",
+        "steps": [
+          "Mở Script Editor, tạo hàm nhanh với cmds.ls(selection=True) và kiểm tra rỗng.",
+          "Thêm validate prefix, đếm số object và kiểm tra tên đích đã tồn tại.",
+          "Bọc vòng lặp bằng undoInfo openChunk và closeChunk trong finally.",
+          "Đổi tên bằng cmds.rename với f-string ba chữ số, in báo cáo kết quả.",
+          "Tạo dialog PySide2 gồm QLineEdit và QPushButton, nối vào hàm xử lý.",
+          "Gắn tool lên shelf bằng shelfButton hoặc Shelf Editor và test ba trường hợp lỗi."
+        ],
+        "deliverable": "File tool_rename.py chạy được, đổi tên đúng ba chữ số, chặn trùng tên, undo một lần và có nút shelf."
+      },
+      "rubric": [
+        {
+          "criterion": "Chạy đúng",
+          "weight": 25,
+          "description": "Đạt khi tool đổi tên đúng prefix và số ba chữ số, giữ nguyên số lượng object."
+        },
+        {
+          "criterion": "Validate và trùng tên",
+          "weight": 20,
+          "description": "Đạt khi chặn selection rỗng, prefix rỗng, quá 999 và tên đích đã tồn tại."
+        },
+        {
+          "criterion": "Undo",
+          "weight": 20,
+          "description": "Đạt khi một lần Ctrl+Z hoàn tác cả loạt và không để lại undo chunk mở."
+        },
+        {
+          "criterion": "Giao diện PySide2",
+          "weight": 15,
+          "description": "Đạt khi dialog mở được, không treo Maya, hiển thị lỗi rõ ràng."
+        },
+        {
+          "criterion": "Shelf và xử lý lỗi",
+          "weight": 20,
+          "description": "Đạt khi nút shelf chạy đúng, try/except bắt lỗi và có ghi chú phiên bản."
+        }
+      ],
+      "terms": [
+        {
+          "en": "MEL",
+          "vi": "Ngôn ngữ lệnh Maya"
+        },
+        {
+          "en": "Python",
+          "vi": "Ngôn ngữ lập trình Python"
+        },
+        {
+          "en": "Script Editor",
+          "vi": "Trình soạn thảo script"
+        },
+        {
+          "en": "maya.cmds",
+          "vi": "Thư viện lệnh Maya"
+        },
+        {
+          "en": "OpenMaya",
+          "vi": "Bộ API Maya"
+        },
+        {
+          "en": "PySide2",
+          "vi": "Bộ giao diện Qt"
+        }
+      ]
+    },
+    "14-pipeline-toi-uu": {
+      "slug": "14-pipeline-toi-uu",
+      "title": "Pipeline, versioning & tối ưu scene",
+      "level": "senior",
+      "order": 14,
+      "duration": 90,
+      "summary": "Tổ chức project, reference theo namespace, dọn scene và lập checklist publish trước khi bàn giao.",
+      "objectives": [
+        "Thiết lập project, workspace và quy tắc versioning rõ ràng.",
+        "Reference asset vào shot với namespace không trùng.",
+        "Dọn history, transform và node thừa để tối ưu scene.",
+        "Lập checklist publish, playblast và handoff đầy đủ."
+      ],
+      "sections": [
+        {
+          "heading": "Project, workspace và cấu trúc thư mục",
+          "body": "<p>Mọi scene nên nằm trong một <strong>project</strong> có cấu trúc cố định. Chạy <code>File &gt; Set Project</code> trỏ đến thư mục gốc, hoặc dùng <code>cmds.workspace(q=True, rootDirectory=True)</code> để kiểm tra. Bên trong tạo các thư mục <code>scenes</code>, <code>sourceimages</code>, <code>cache</code>, <code>alembic</code>, <code>renders</code>, <code>publish</code>; đặt tên không dấu, không khoảng trắng.</p><p><strong>Versioning</strong> theo mẫu <code>asset_hero_v001.mb</code>, tăng số mỗi lần lưu lớn, không ghi đè bản cũ. Dùng <code>cmds.file(rename='D:/project/scenes/asset_hero_v002.mb')</code> rồi <code>cmds.file(save=True, type='mayaBinary')</code>. Giữ một bản .ma để so sánh text khi cần.</p><p>Texture phải nằm trong project và dùng đường dẫn tương đối. Nếu file texture nằm ngoài, copy vào <code>sourceimages</code> trước khi publish.</p><p>Đặt quy tắc tên từ đầu dự án và ghi vào README: chữ thường, gạch dưới, không dấu. Kiểm tra đường dẫn texture bằng Relative Path Editor trước khi gửi file, và giữ một bản scene trống làm template cho asset mới.</p><p>Lưu một bản project template với các thư mục chuẩn để mọi scene mới bắt đầu cùng cấu trúc, tránh mỗi người tạo một kiểu.</p>"
+        },
+        {
+          "heading": "Reference và namespace",
+          "body": "<p>Với asset dùng lại trong shot, hãy <strong>reference</strong> thay vì import. Dùng <code>cmds.file('D:/project/publish/chr_hero_v003.ma', reference=True, namespace='chr_hero')</code>; Maya giữ liên kết tới file gốc và cho phép cập nhật sau. Mỗi reference nên có <strong>namespace</strong> riêng để tránh trùng tên; kiểm tra bằng <code>cmds.namespaceInfo()</code>.</p><p>Đặt tên theo cấu trúc <code>namespace:asset_part</code>, ví dụ <code>chr_hero:geo_body</code>. Không đổi tên node bên trong reference trừ khi có chủ đích; mọi chỉnh sửa cục bộ nên nằm ở lớp scene hoặc namespace riêng. Dùng <code>cmds.referenceQuery(refNode, filename=True)</code> để biết file gốc.</p><p>Trước khi giao file, lock reference và dọn namespace rỗng. Namespace trùng hoặc lồng quá sâu là nguyên nhân phổ biến khiến tool không tìm thấy object.</p><p>Khi có nhiều reference, đặt chúng trong group riêng và khóa transform để tránh dịch nhầm cả cụm. Chỉ mở reference edit khi thật cần, và ghi lại namespace đã dùng trong README của shot để người sau tra cứu.</p><p>Đặt tên group reference theo asset và version, không theo tên người làm; cách này giúp shot dễ chuyển giao giữa các artist.</p>"
+        },
+        {
+          "heading": "Dọn scene và tối ưu",
+          "body": "<p>Scene nặng thường do history, node ẩn và texture quá lớn. Chạy <code>cmds.delete(ch=True)</code> cho mesh đã chốt, <code>cmds.FreezeTransformations()</code> để đưa transform về 0, và <code>cmds.OptimizeScene()</code> để xóa node không dùng. Kiểm tra bằng <code>Edit &gt; Delete by Type &gt; Unused Nodes</code> trước khi lưu.</p><p>Với asset tĩnh nặng, xuất <strong>GPU cache</strong> bằng <code>Cache &gt; GPU Cache &gt; Export</code> để viewport nhẹ hơn. Giảm texture 4K xuống 2K nếu không cần cận cảnh, và xóa display layer rỗng. Theo dõi số vertex, số material và dung lượng file trước và sau khi tối ưu.</p><p>Đừng xóa lịch sử trên mesh còn rig hoặc blend shape đang hoạt động; kiểm tra dependency bằng <code>cmds.listConnections</code> trước khi xóa.</p><p>Đo thời gian mở file và số draw call trước khi tối ưu để biết mục tiêu. Sau khi xóa, mở lại scene và kiểm tra material còn đúng; nếu có rig hoặc blend shape, test lại biến dạng trước khi chốt.</p><p>Nếu scene còn cache hoặc reference, kiểm tra lại đường dẫn sau khi chuyển máy; đường dẫn tuyệt đối là nguyên nhân hỏng scene phổ biến.</p>"
+        },
+        {
+          "heading": "Publish checklist và handoff",
+          "body": "<p>Một buổi <strong>publish</strong> tốt có checklist ngắn: đúng tên và version, hierarchy sạch, pivot đúng, scale 1, material và texture relative, cache đã attach, camera render được đặt tên, playblast 720p kèm theo. Chạy <code>cmds.playblast(filename='D:/project/publish/asset_hero_v003_playblast.mov', format='qt', compression='H.264', widthHeight=(1280, 720), percent=100, forceOverwrite=True, viewer=False)</code> để người nhận xem nhanh.</p><p>Ghi một file <code>README.txt</code> nêu phạm vi, phần đã làm, phần chưa làm và các lỗi đã biết. <strong>Handoff</strong> cho lighting hoặc comp cần kèm danh sách AOV, camera và frame range. Không gửi kèm file test hoặc cache rác.</p><p>Lưu bản publish vào thư mục chỉ đọc, giữ bản làm việc riêng. Người nhận phải mở được file mà không cần hỏi thêm đường dẫn.</p><p>Checklist nên nằm trong file text đi kèm, không chỉ trong đầu. Người nhận phải biết frame range, camera và version đang dùng; nếu có lỗi đã biết, ghi rõ mức độ ảnh hưởng thay vì che giấu.</p><p>Chạy checklist hai lần: trước khi lưu publish và sau khi mở lại file từ thư mục publish, để chắc không thiếu texture hoặc cache.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Audit và publish một scene asset",
+        "brief": "Kiểm tra scene có sẵn, sửa naming, reference, namespace rồi tối ưu và viết checklist.",
+        "steps": [
+          "Mở scene, kiểm tra project hiện tại bằng workspace và liệt kê object sai tên.",
+          "Đổi tên theo mẫu asset_part_v001, sửa reference và đặt namespace riêng.",
+          "Xóa history, freeze transform, dọn unused nodes và kiểm tra dependency trước khi xóa.",
+          "Giảm texture thừa, xóa display layer rỗng và ghi lại dung lượng trước sau.",
+          "Xuất playblast 720p và kiểm tra camera, frame range, material.",
+          "Viết README và checklist publish, lưu bản v001 vào thư mục publish."
+        ],
+        "deliverable": "Scene đã audit có naming và namespace sạch, dung lượng giảm, playblast, README và checklist publish đầy đủ."
+      },
+      "rubric": [
+        {
+          "criterion": "Project và versioning",
+          "weight": 20,
+          "description": "Đạt khi project đúng cấu trúc, file đúng tên version và texture dùng đường dẫn tương đối."
+        },
+        {
+          "criterion": "Reference và namespace",
+          "weight": 25,
+          "description": "Đạt khi reference mở đúng, namespace riêng, không trùng và tool vẫn tìm thấy object."
+        },
+        {
+          "criterion": "Dọn scene và tối ưu",
+          "weight": 25,
+          "description": "Đạt khi history, transform, unused nodes và texture được xử lý, dung lượng giảm."
+        },
+        {
+          "criterion": "Checklist publish",
+          "weight": 20,
+          "description": "Đạt khi checklist đủ mục, có playblast, camera và ghi chú lỗi đã biết."
+        },
+        {
+          "criterion": "Handoff",
+          "weight": 10,
+          "description": "Đạt khi README rõ phạm vi, người nhận mở file không cần hỏi thêm."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Workspace",
+          "vi": "Không gian làm việc"
+        },
+        {
+          "en": "Reference",
+          "vi": "Tham chiếu scene"
+        },
+        {
+          "en": "Namespace",
+          "vi": "Không gian tên"
+        },
+        {
+          "en": "Versioning",
+          "vi": "Quản lý phiên bản"
+        },
+        {
+          "en": "Playblast",
+          "vi": "Xem trước chuyển động"
+        },
+        {
+          "en": "Scene",
+          "vi": "Cảnh"
+        }
+      ]
+    },
+    "15-portfolio-review": {
+      "slug": "15-portfolio-review",
+      "title": "Portfolio & quy trình review chuyên nghiệp",
+      "level": "senior",
+      "order": 15,
+      "duration": 90,
+      "summary": "Chọn ba piece, dựng reel 60–90 giây, làm PDF one-pager và quy trình tự review portfolio.",
+      "objectives": [
+        "Chọn ba piece mạnh và viết câu chuyện cho từng piece.",
+        "Dựng reel 60–90 giây đúng nhịp, đúng thứ tự.",
+        "Trình bày breakdown kỹ thuật và PDF one-pager.",
+        "Tự review bằng rubric, thu feedback và chọn nơi đăng."
+      ],
+      "sections": [
+        {
+          "heading": "Chọn ba piece và kể câu chuyện",
+          "body": "<p>Portfolio không phải nơi chứa mọi thứ bạn từng làm. Chọn ba piece mạnh nhất, đa dạng vai trò: một asset hard-surface, một nhân vật hoặc rig, một shot có lighting hoặc simulation. Mỗi piece cần một câu chuyện ngắn: brief, vai trò của bạn, giới hạn thời gian, quy trình và kết quả. Nhà tuyển dụng quan tâm bạn giải quyết vấn đề thế nào hơn là số lượng ảnh.</p><p>Với mỗi piece, chuẩn bị ba lớp hình: beauty shot, wireframe hoặc clay, và breakdown kỹ thuật. Loại bỏ piece cũ không còn đại diện cho trình độ hiện tại; một portfolio bốn piece xuất sắc tốt hơn mười piece làng nhàng.</p><p>Đặt tên file thống nhất <code>tenban_asset_v001</code>. Ghi rõ phần nào do bạn làm, phần nào dùng base mesh hoặc asset có sẵn.</p><p>Đặt mỗi piece trong một thư mục riêng gồm ảnh gốc, file breakdown và ghi chú vai trò. Giữ lại các bản trước để thấy tiến bộ, nhưng chỉ đưa bản tốt nhất vào portfolio.</p>"
+        },
+        {
+          "heading": "Dựng reel 60–90 giây",
+          "body": "<p><strong>Reel</strong> nên dài 60–90 giây, mở bằng piece mạnh nhất trong 5 giây đầu. Dùng title card 2 giây cho tên và vai trò, sau đó mỗi piece 20–25 giây gồm beauty, breakdown và một chi tiết chứng minh tay nghề. Kết thúc bằng thông tin liên hệ, không cần nhạc lớn.</p><p>Xuất 1920 × 1080, 24 hoặc 30 fps, H.264 chất lượng cao. Dùng <code>cmds.playblast</code> để quay turntable hoặc test animation, rồi dựng bằng phần mềm edit. Giữ nhịp cắt đều, tránh hiệu ứng chuyển cảnh rườm rà; người xem phải thấy tác phẩm, không phải thấy kỹ xảo dựng phim.</p><p>Nhạc nền nhỏ hơn thoại và tiếng động; nếu không có bản quyền, dùng nhạc miễn phí và ghi nguồn. Kiểm tra reel trên điện thoại để chắc chi tiết vẫn đọc được.</p><p>Dùng nhịp cắt chậm hơn ở phần breakdown để người xem kịp đọc chi tiết. Đừng để logo hoặc tên che lên tác phẩm; đặt chúng ở góc và giữ trong vài giây.</p>"
+        },
+        {
+          "heading": "Trình bày kỹ thuật và PDF one-pager",
+          "body": "<p>Phần <strong>breakdown</strong> phải chứng minh quy trình: wireframe cho topology, UV checker cho texture, sơ đồ đèn cho lighting, ảnh joint/control cho rig, frame cache cho sim. Chụp ở độ phân giải đủ lớn, chú thích ngắn bằng tiếng Anh hoặc song ngữ. Đừng đưa quá nhiều ảnh nhỏ; ba ảnh rõ tốt hơn mười ảnh nhiễu.</p><p>Làm <strong>PDF one-pager</strong> gồm tên, vai trò, phần mềm, ba thumbnail, một breakdown và thông tin liên hệ. Đặt tên <code>tenban_portfolio_2026.pdf</code>, dung lượng dưới 10 MB. PDF là bản gửi kèm email; reel là bản xem online.</p><p>Dùng cùng một bố cục, font và màu cho mọi piece để portfolio trông như một sản phẩm hoàn chỉnh, không phải album ảnh rời.</p><p>Chú thích mỗi ảnh bằng một dòng ngắn: phần nào bạn làm, công cụ nào, thời gian thực hiện. Nếu dùng asset có sẵn, ghi nguồn rõ ràng để tránh hiểu nhầm.</p>"
+        },
+        {
+          "heading": "Tự review, feedback và nơi đăng",
+          "body": "<p>Tự review bằng rubric: ấn tượng đầu, độ rõ của vai trò, chất lượng kỹ thuật, cách trình bày và tính trung thực. Nhờ ba người xem: một artist cùng ngành, một senior và một người không làm 3D. Ghi lại mọi câu hỏi họ hỏi; chỗ nào phải giải thích nhiều là chỗ cần sửa.</p><p>Đăng reel trên ArtStation, Vimeo và LinkedIn; gắn link portfolio trong CV. Với studio, gửi đúng vị trí tuyển dụng, kèm một đoạn ngắn về piece liên quan. Theo dõi phản hồi trong bảng tính, cập nhật reel mỗi quý và giữ file gốc có tổ chức.</p><p>Đừng đăng tác phẩm chưa hoàn thiện chỉ để có thêm bài. Một portfolio nhỏ, sạch và trung thực sẽ đi xa hơn.</p><p>Lưu mọi feedback vào một file, kể cả ý kiến trái chiều; sau đó chọn lọc thay vì sửa theo tất cả. Đặt lịch cập nhật portfolio mỗi quý để reel không bị cũ.</p>"
+        }
+      ],
+      "exercise": {
+        "title": "Reel 60–90 giây và PDF one-pager",
+        "brief": "Chọn ba piece, dựng reel có breakdown và gói hồ sơ gửi kèm.",
+        "steps": [
+          "Chọn ba piece mạnh, viết brief, vai trò và kết quả cho từng piece.",
+          "Xuất beauty, wireframe hoặc clay và breakdown cho mỗi piece.",
+          "Dựng reel theo thứ tự piece mạnh nhất trước, mỗi piece 20–25 giây.",
+          "Thêm title card, tên, vai trò và thông tin liên hệ; xuất H.264 1080p.",
+          "Làm PDF one-pager với ba thumbnail, một breakdown và link reel.",
+          "Nhờ ba người review bằng rubric, ghi feedback và sửa bản cuối."
+        ],
+        "deliverable": "Reel 60–90 giây, PDF one-pager dưới 10 MB và bảng feedback đã xử lý."
+      },
+      "rubric": [
+        {
+          "criterion": "Chọn piece và câu chuyện",
+          "weight": 20,
+          "description": "Đạt khi ba piece đa dạng, vai trò rõ và mỗi piece có brief, quy trình, kết quả."
+        },
+        {
+          "criterion": "Dựng reel và nhịp",
+          "weight": 25,
+          "description": "Đạt khi reel 60–90 giây, mở bằng piece mạnh, cắt đúng nhịp và dễ xem."
+        },
+        {
+          "criterion": "Breakdown kỹ thuật",
+          "weight": 25,
+          "description": "Đạt khi có wireframe, UV, lighting, rig hoặc sim đủ để chứng minh quy trình."
+        },
+        {
+          "criterion": "PDF và trình bày",
+          "weight": 15,
+          "description": "Đạt khi one-pager gọn, đúng tên, dưới 10 MB và thống nhất bố cục."
+        },
+        {
+          "criterion": "Feedback và cập nhật",
+          "weight": 15,
+          "description": "Đạt khi có feedback từ ba người, ghi chú rõ và bản cuối đã sửa."
+        }
+      ],
+      "terms": [
+        {
+          "en": "Portfolio",
+          "vi": "Hồ sơ tác phẩm"
+        },
+        {
+          "en": "Showreel",
+          "vi": "Reel giới thiệu"
+        },
+        {
+          "en": "Breakdown",
+          "vi": "Phân tích quy trình"
+        },
+        {
+          "en": "Turntable",
+          "vi": "Vòng xoay mẫu"
+        },
+        {
+          "en": "Feedback",
+          "vi": "Góp ý"
+        },
+        {
+          "en": "ArtStation",
+          "vi": "Nền tảng trưng bày"
+        }
+      ]
+    }
+  }
+}

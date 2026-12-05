@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05080C">
+  <title>MAYA // TRAINING PROTOCOL — Học Maya 2023 từ 0</title>
+  <meta name="description" content="Hệ thống học Maya 2023 tiếng Việt từ Beginner đến Senior: bài học, bài tập, tiêu chí chấm, tra cứu 5207 lệnh và 437 phím tắt.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2305080C'/%3E%3Cpath d='M10 10h34l10 10v34H20L10 44z' fill='none' stroke='%2300F0FF' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='30' font-weight='bold' fill='%2300F0FF' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+
+  <header class="hud-header">
+    <a class="brand" href="#/" aria-label="MAYA Training Protocol — Tổng quan">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span class="brand-text">
+        <span class="brand-title">MAYA <span class="brand-slash">//</span> TRAINING PROTOCOL</span>
+        <span class="brand-sub">MAYA_2023.3 · VIETNAMESE_LEARNING_SYSTEM</span>
+      </span>
+    </a>
+
+    <nav class="hud-nav" aria-label="Điều hướng chính">
+      <a href="#/" data-nav="home">Tổng quan</a>
+      <a href="#/lo-trinh" data-nav="roadmap">Lộ trình</a>
+      <a href="#/tra-cuu" data-nav="lookup">Tra cứu</a>
+      <a href="#/thuat-ngu" data-nav="glossary">Thuật ngữ</a>
+    </nav>
+
+    <div class="hud-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text micro">SYS.READY</span>
+      <button id="sfx-toggle" class="sfx-btn" type="button" aria-pressed="true" title="Bật/tắt hiệu ứng âm thanh">SFX: ON</button>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell">
+    <div class="boot-screen">
+      <div class="boot-mark">M</div>
+      <p class="micro">INITIALIZING // MAYA_2023_DB</p>
+    </div>
+  </main>
+
+  <footer class="hud-footer">
+    <span class="micro">SYS.READY // MAYA_2023_DB</span>
+    <span class="footer-mid">Dữ liệu Phase 1 · 2026-12-02 · Không backend · Tiến độ lưu local</span>
+    <span class="micro">DATA_STREAM: ACTIVE</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
